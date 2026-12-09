@@ -18,6 +18,25 @@
    "draft": true,
    "expires": "",
    "booked": false
+  },
+  {
+   "id": "seasonal-two-free-parades-land-and-sea",
+   "category": "Seasonal Experiences",
+   "headline": "Two Free Parades, Land and Sea",
+   "time": "2026-12-09T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "TWO FREE PARADES, LAND AND SEA\nOn Saturday you can watch marching bands on Crown Valley Parkway in the morning and boats strung with holiday lights in Dana Point Harbor that night. The boats also parade on Friday and Sunday.\n\n• Laguna Niguel Holiday Parade: Sat., Dec. 12, 10 a.m.–noon. Watch for free along Crown Valley Parkway between Nueva Vista and Central Park Drive.\n• Parade info & parking: https://cityoflagunaniguel.org/1884/Holiday-Parade\n\n• Dana Point Harbor Boat Parade of Lights: Dec. 11–13, 6:30–8 p.m. each night. This year’s theme is Harboritaville. For a free, close-up view, try the walkway near Baby Beach.\n• Harbor guide: https://danapointharbor.com/holidays-at-the-harbor/\n\nSource: City of Laguna Niguel, Kidsguide, Dana Point Harbor Partners, Visit Dana Point, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #LagunaNiguel #DanaPoint",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/seasonal-two-free-parades-land-and-sea-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/seasonal-two-free-parades-land-and-sea-2.png"
+   ],
+   "alt": [
+    "A family waves from a small boat draped in red and silver tinsel and colorful string lights, gliding through a sunlit Southern California harbor with palms and a lighthouse. Text: Two Free Parades, Land and Sea; South OC, Dec. 11–13; Free to Watch.",
+    "A smiling family rides in a red convertible with tinsel around the windshield and a plaid bow, while spectators clap along a palm-lined street. Text: From the Curb to the Harbor; Laguna Niguel Holiday Parade, Dec. 12; Boat Parade of Lights, Dana Point Harbor, Dec. 11–13."
+   ],
+   "draft": true,
+   "expires": "2026-12-12T12:00",
+   "booked": false
   }
  ]
 }
