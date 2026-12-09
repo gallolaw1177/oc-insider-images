@@ -18,6 +18,25 @@
    "draft": true,
    "expires": "2027-01-10T17:00",
    "booked": false
+  },
+  {
+   "id": "datenight-marlon-wayans-takes-the-mic",
+   "category": "Date Nights & Nightlife",
+   "headline": "Marlon Wayans Takes the Mic",
+   "time": "2026-12-09T16:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "MARLON WAYANS TAKES THE MIC\nCatch Marlon Wayans at Brea Improv’s early Saturday show. Plan on two items per person in the showroom: food and nonalcoholic drinks count, too.\n\n• Saturday, Dec. 12 · Doors at 5:30 PM; show at 7 PM\n• Brea Improv · 180 S. Brea Blvd., Brea\n• Ages 21+ · Tickets from $55.50\n• Park free in the structure across the street.\n• For the early show, select 7 PM: https://improv.com/brea/comic/marlon%20wayans/\n\nSource: Brea Improv, TicketWeb, Dec. 9, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Brea #OCDateNight",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-09/datenight-marlon-wayans-takes-the-mic-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-09/datenight-marlon-wayans-takes-the-mic-2.png"
+   ],
+   "alt": [
+    "Cartoon comedian laughing on a small stage in front of a red brick wall and spotlight, with a happy audience and palm trees. Text: Marlon Wayans Takes the Mic, Date Nights, Brea Improv, Sat, Dec. 12, 21+.",
+    "Cartoon comedian with a mic on a brick-wall stage under colorful spotlights, couples laughing at tables with drinks and appetizers, coastal view behind. Text: The early show, doors 5:30 PM, show 7 PM, tickets from $55.50."
+   ],
+   "draft": true,
+   "expires": "2026-12-12T19:00",
+   "booked": false
   }
  ]
 }
