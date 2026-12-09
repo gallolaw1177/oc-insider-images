@@ -94,6 +94,25 @@
    "booked": false
   },
   {
+   "id": "weekend-four-free-holiday-stops",
+   "category": "Weekend Events",
+   "headline": "Four Free Holiday Stops",
+   "time": "2026-12-09T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "FOUR FREE HOLIDAY STOPS\nCatch a movie in Brea on Friday night or take the kids to Buena Park’s snow slide on Saturday. Admission is free at all four events.\n\n• Fri, Dec. 11 · Movies Under the Stars: A Christmas Carol starts at 7 PM. Brea Civic & Cultural Center, 1 Civic Center Circle, Brea. Free parking.\nhttps://www.cityofbrea.gov/Calendar.aspx?EID=9890\n\n• Sat, Dec. 12 · Candy Caneland & Craft Fair, 10 AM–4 PM. Ehlers Event Center, 8150 Knott Ave., Buena Park. Parking at Ehlers is limited; shuttle from Peak Park Pool, 7225 El Dorado Dr., 9 AM–5 PM.\nhttps://www.buenapark.com/city_departments/community_services/special_events/candy_caneland___craft_faire.php\n\n• Sat, Dec. 12 · Holiday Wonderfest, 11 AM–1 PM. Santa photos in the courtyard near Petco at Anaheim Hills Festival, 8020 E. Santa Ana Canyon Rd., Anaheim. Free parking.\nhttps://www.eventbrite.com/e/holiday-wonderfest-at-anaheim-hills-festival-tickets-2004496094779\n\n• Sun, Dec. 13 · Holiday Festival, noon–4 PM. Live music and kids’ art workshops at Muckenthaler Cultural Center, 1201 W. Malvern Ave., Fullerton. Free parking.\nhttps://themuck.org/program/2026-12-13\n\nSource: City of Brea, Brea Gallery, City of Buena Park, Visit Buena Park, Anaheim Hills Festival, Clubhouse Characters, Muckenthaler Cultural Center, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #BuenaPark #Anaheim #Fullerton",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/weekend-four-free-holiday-stops-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/weekend-four-free-holiday-stops-2.png"
+   ],
+   "alt": [
+    "Cartoon of a smiling girl on an inner tube at the top of an icy slide, with her family and kids at a craft table under palms. Text: Four Free Holiday Stops; A Christmas Carol, Brea; Candy Caneland & Craft Fair, Buena Park.",
+    "Cartoon of a girl holding a paper snowflake at a craft table with markers, with families by a big ice slide near a Spanish-style building. Text: Santa Photos and Sunday Art; Holiday Wonderfest, Anaheim; Holiday Festival at The Muck, Fullerton."
+   ],
+   "draft": true,
+   "expires": "2026-12-13T16:00",
+   "booked": false
+  },
+  {
    "id": "news-new-mental-health-campus",
    "category": "Local News & Important Updates",
    "headline": "New Mental Health Campus",
@@ -108,6 +127,25 @@
    ],
    "draft": true,
    "expires": "2026-12-31T23:59",
+   "booked": false
+  },
+  {
+   "id": "food-spring-rolls-two-ways-at-brodard",
+   "category": "Food Guides",
+   "headline": "Spring Rolls Two Ways at Brodard",
+   "time": "2026-12-09T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "SPRING ROLLS TWO WAYS AT BRODARD\nBrodard's grilled pork spring rolls are wrapped in rice paper with crunchy wonton skin and come with Mom’s orange sauce. The eggplant tempura rolls have asparagus, cucumber and cilantro and come with soy vinaigrette.\n\n• Grilled pork: $8.55 for 3 rolls or $11.40 for 4\n• Eggplant tempura: $6.50 for 2 rolls\n• 16105 Brookhurst St., Fountain Valley\n• Open daily, 8 a.m.–9 p.m.\n\nSource: Brodard Restaurant, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #FountainValley #SpringRolls",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/food-spring-rolls-two-ways-at-brodard-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/food-spring-rolls-two-ways-at-brodard-2.png"
+   ],
+   "alt": [
+    "Cartoon of three friends laughing and eating spring rolls on a sunny patio, with a plate of grilled pork rolls, herbs and orange dipping sauce up front. Text: Spring Rolls Two Ways at Brodard, Fountain Valley, Open daily.",
+    "Cartoon of a couple biting into spring rolls at a sunny outdoor table, with tempura rolls and dipping sauce on a plate. Text: Two Picks $6.50–$11.40, grilled pork, eggplant tempura, 16105 Brookhurst St., daily 8 a.m.–9 p.m."
+   ],
+   "draft": true,
+   "expires": "",
    "booked": false
   },
   {
