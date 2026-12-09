@@ -88,6 +88,44 @@
    "draft": true,
    "expires": "",
    "booked": false
+  },
+  {
+   "id": "openings-north-italia-opens-at-the-shops",
+   "category": "Restaurant Openings",
+   "headline": "North Italia Opens at The Shops",
+   "time": "2026-12-09T20:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "NORTH ITALIA OPENS AT THE SHOPS\nNorth Italia is bringing modern Italian cooking to The Shops at Mission Viejo. Stop in for fresh pappardelle with Bolognese sauce at lunch ($28), or head to the bar for a $10 Margherita flatbread during happy hour.\n\n• Opens Wednesday, Dec. 16\n• 555 Shops at Mission Viejo, Suite 1100, Mission Viejo\n• Lunch: Mon–Fri, 11 a.m.–4 p.m.\n• Brunch: Sat–Sun, 10:30 a.m.–4 p.m.\n• Dinner: Sun–Thu, 4–10 p.m.; Fri–Sat, 4–11 p.m.\n• Bar happy hour: Mon–Fri, 3–6 p.m.\n\nSource: North Italia, The Shops at Mission Viejo, Dec. 9, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #MissionViejo",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/833f95a87dea980d07c6456092d5e9fe488a4cb8/posts/2026-12-09/openings-north-italia-opens-at-the-shops-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/833f95a87dea980d07c6456092d5e9fe488a4cb8/posts/2026-12-09/openings-north-italia-opens-at-the-shops-2.png"
+   ],
+   "alt": [
+    "Painted upscale dining room with tall windows, an open kitchen, a bar and diners, with a bowl of pappardelle Bolognese and white wine in front. Text: Orange County Insider, Restaurant Openings, North Italia Opens at The Shops, Mission Viejo, Dec. 16.",
+    "Sunlit restaurant with floor-to-ceiling windows, an open pizza oven, a bar and patio tables facing hills and a lake, and a hand lifting a flatbread slice. Text: Lunch or happy hour? The Shops Suite 1100, pappardelle $28, happy hour 3–6 p.m., $10 flatbread."
+   ],
+   "draft": true,
+   "expires": "2026-12-17T00:00",
+   "booked": false
+  },
+  {
+   "id": "datenight-swing-into-christmas",
+   "category": "Date Nights & Nightlife",
+   "headline": "Swing Into Christmas",
+   "time": "2026-12-10T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "SWING INTO CHRISTMAS\n\nLearn a few swing basics in the intro class, then try them out when Jonathan Stout and his Campus Five play with Hilary Alexander at ATOMIC Ballroom’s Lindy Christmas Swing Dance. Already know your steps? Skip the class and come for the band.\n\n• Friday, Dec. 18 · 7:45 PM intro class; live music at 9 PM. The night ends at midnight.\n• ATOMIC Ballroom · 17961 Sky Park Circle, Building 38, Irvine\n• Dance only: $20 in advance or $25 at the door.\n• Class and dance: $28 for the drop-in class, plus $10 for the dance.\n• Tickets: https://atomicballroom.com/lindychristmas/\n\nSource: ATOMIC Ballroom, Dec. 9, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Irvine #SwingDancing",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/833f95a87dea980d07c6456092d5e9fe488a4cb8/posts/2026-12-09/datenight-swing-into-christmas-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/833f95a87dea980d07c6456092d5e9fe488a4cb8/posts/2026-12-09/datenight-swing-into-christmas-2.png"
+   ],
+   "alt": [
+    "Cartoon of a swing couple linked by one hand on a ballroom floor, with a live band behind and palm trees and hills beyond. Swing Into Christmas, Date Nights, Irvine, Friday, Dec. 18.",
+    "Cartoon of a singer, guitarist and band beside a ballroom floor where swing couples dance, with palm trees and hills outside. Lindy Christmas Swing Dance, ATOMIC Ballroom, 7:45 PM, 9 PM, $20 advance, $25 door."
+   ],
+   "draft": true,
+   "expires": "2026-12-19T00:00",
+   "booked": false
   }
  ]
 }
