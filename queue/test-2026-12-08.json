@@ -58,20 +58,56 @@
    "booked": false
   },
   {
+   "id": "seasonal-two-parades-one-saturday",
+   "category": "Seasonal Experiences",
+   "headline": "Two Parades, One Saturday",
+   "time": "2026-12-09T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "TWO PARADES, ONE SATURDAY\nStart Saturday on Crown Valley Parkway in Laguna Niguel, then head to Dana Point Harbor that evening for the Boat Parade of Lights. You can watch both parades for free.\n\n• Laguna Niguel Holiday Parade — Sat., Dec. 12 at 10 a.m. Watch along Crown Valley Parkway between Nueva Vista and Central Park Drive.\n• Dana Point Harbor Boat Parade of Lights — Dec. 11–13, 6:30–8 p.m. each night. For a free spot on shore, try the walkways near Baby Beach.\n\n• Laguna Niguel parade page with parking map: https://cityoflagunaniguel.org/1884/Holiday-Parade\n• Dana Point parade guide: https://visitdanapoint.com/blog/post/dana-point-boat-parade-of-lights/\n\nSource: City of Laguna Niguel, Dana Point Harbor, Visit Dana Point, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #LagunaNiguel #DanaPoint",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/seasonal-two-parades-one-saturday-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/seasonal-two-parades-one-saturday-2.png"
+   ],
+   "alt": [
+    "Cartoon sailboat wrapped in red and silver tinsel carries a smiling family and a golden retriever across dark harbor water, with lit rigging and boats behind. Text: Two Parades, One Saturday, Orange County, Dec. 12, Free to Watch.",
+    "Cartoon red convertible with tinsel around the windshield and a plaid bow carries a cheering family past crowds, with Dana Point Harbor's lit sailboats behind. Text: Laguna Niguel Holiday Parade, Sat., Dec. 12, 10 a.m., Crown Valley Parkway; Boat Parade of Lights, Dec. 11–13, 6:30–8 p.m., Dana Point Harbor."
+   ],
+   "draft": true,
+   "expires": "2026-12-12T10:00",
+   "booked": false
+  },
+  {
    "id": "family-christmas-at-the-oc-zoo",
    "category": "Family Activities",
    "headline": "Christmas at the OC Zoo",
    "time": "2026-12-09T08:00:00",
    "timezone": "America/Los_Angeles",
-   "text": "CHRISTMAS AT THE OC ZOO\n\nThe kids can meet Santa, make holiday crafts and hear a story from Mrs. Claus. Zoo animals will also receive treats hidden inside Christmas trees.\n\n• Saturday, Dec. 12 · 10 a.m.–3 p.m.\n• OC Zoo inside Irvine Regional Park · 1 Irvine Park Road, Orange\n• Admission: $2 for ages 3 and up; free for ages 2 and under\n• Parking: $5 per vehicle\n• No reservation needed. Zoo passes and coupons aren’t valid for this event.\n• Event details: https://parks.oc.gov/events/christmas-oc-zoo\n\nSource: OC Parks, Dec. 2, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Orange #OCZoo",
+   "text": "CHRISTMAS AT THE OC ZOO\nZoo animals receive treat-filled holiday “gifts” hidden inside Christmas trees. Kids can visit with Santa, make festive crafts and join Mrs. Claus for story time.\n\n• Saturday, Dec. 12, 10 a.m.–3 p.m.\n• OC Zoo at Irvine Regional Park, 1 Irvine Park Road, Orange\n• Admission: $2 for ages 3 and up; free for kids under 3\n• Parking: $5 per vehicle\n• No reservation needed. Zoo coupons and passes are not valid for this event.\n• Event details: https://parks.oc.gov/events/christmas-oc-zoo\n\nSource: OC Parks, Dec. 2, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #OrangeCA #OCZoo",
    "media": [
     "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/family-christmas-at-the-oc-zoo-1.png"
    ],
    "alt": [
-    "Cartoon black jaguar grabs a blue-and-white wrapped gift box on rocks as delighted kids and parents watch over a zoo fence. Text: Christmas at the OC Zoo; 10 a.m.–3 p.m.; Storytime with Mrs. Claus; $2 entry."
+    "Cartoon black jaguar rests a paw on a cardboard box wrapped in blue-and-silver tree paper as two delighted kids and parents look on. Text: Christmas at the OC Zoo, Family Activities, 10 a.m.–3 p.m., $2 admission, story time with Mrs. Claus."
    ],
    "draft": true,
    "expires": "2026-12-12T15:00",
+   "booked": false
+  },
+  {
+   "id": "news-new-airport-name-same-code",
+   "category": "Local News & Important Updates",
+   "headline": "New Airport Name, Same Code",
+   "time": "2026-12-09T11:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "NEW AIRPORT NAME, SAME CODE\nOn Dec. 7, the airport put the name Orange County Airport on its homepage. If you still see John Wayne Airport, it’s the same place.\n\n• Booking a flight: Search for SNA. The airport code hasn’t changed.\n• Pilots’ charts: The FAA is keeping the John Wayne name on its maps.\n• Picking someone up: The terminal is at 18601 Airport Way, Santa Ana.\n\nSource: Orange County Airport, U.S. Department of Transportation, Aviation Week, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #SantaAna",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/news-new-airport-name-same-code-1.png"
+   ],
+   "alt": [
+    "Illustration of a sunny airport terminal with a vaulted skylight ceiling, big windows onto palm trees and hills, travelers, flowers and a blue suitcase. Text: New Airport Name, Same Code; use SNA; FAA charts keep John Wayne."
+   ],
+   "draft": true,
+   "expires": "",
    "booked": false
   }
  ]
