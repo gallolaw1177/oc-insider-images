@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-08",
+ "test": true,
+ "posts": [
+  {
+   "id": "news-two-airport-names-one-code",
+   "category": "Local News & Important Updates",
+   "headline": "Two Airport Names, One Code",
+   "time": "2026-12-09T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "TWO AIRPORT NAMES, ONE CODE\n\nAs of Dec. 8, the airport’s homepage uses the name Orange County Airport. County supervisors voted 3–2 on Dec. 1 to restore that name.\n\n• Booking a flight? Search SNA. The airport code hasn’t changed.\n• At the airport: On Dec. 6, ABC7 found that entrance signs still said John Wayne Airport, but the sign on the administration building had already come down.\n• On flight charts: The FAA will keep the John Wayne name.\n• Picking someone up? Use 18601 Airport Way, Santa Ana, for the passenger terminal.\n\nSource: Orange County Airport, Orange County Board of Supervisors, ABC7 Los Angeles, Aviation Week, AVweb, U.S. Department of Transportation, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #SantaAna",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/news-two-airport-names-one-code-1.png"
+   ],
+   "alt": [
+    "Illustration of a bright airport terminal with arched ceilings, skylights and tall windows facing palm trees and hills, with travelers and a hand gripping a suitcase handle. Text: Two Airport Names, One Code; Local News; SNA booking tip."
+   ],
+   "draft": true,
+   "expires": "",
+   "booked": false
+  }
+ ]
+}
