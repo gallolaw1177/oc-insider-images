@@ -3,23 +3,6 @@
  "test": true,
  "posts": [
   {
-   "id": "free-drawing-the-grinch",
-   "category": "Free & Inexpensive Activities",
-   "headline": "Drawing the Grinch",
-   "time": "2026-12-09T08:00:00",
-   "timezone": "America/Los_Angeles",
-   "text": "DRAWING THE GRINCH\n\nThe Hilbert Museum is showing dozens of pieces of original art from the 1966 TV special “How the Grinch Stole Christmas!” You can see both production drawings and hand-painted animation cels.\n\n• Through Jan. 10, 2027 · Wed–Sun, 10 a.m.–5 p.m.\n• Closed Dec. 24, 25 and 31; see the museum's Visit page for other holiday closures\n• Hilbert Museum, North Wing · 167 N. Atchison St., Orange\n• Admission: Free. The museum recommends reserving online.\n• Parking: Free at the Old Towne West garage, 130 N. Lemon St.\n• Reserve: https://hilbertmuseum.org/reservations/\n\nSource: Hilbert Museum of California Art, Chapman University, Dec. 9, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Orange #AnimationArt",
-   "media": [
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-09/free-drawing-the-grinch-1.png"
-   ],
-   "alt": [
-    "Cartoon family of four points at framed drawings in a sunny Spanish-style museum gallery with arches and palms. Text: Orange County Insider, Drawing the Grinch, Hilbert Museum North Wing, Free admission."
-   ],
-   "draft": true,
-   "expires": "2027-01-10T17:00",
-   "booked": false
-  },
-  {
    "id": "datenight-marlon-wayans-takes-the-mic",
    "category": "Date Nights & Nightlife",
    "headline": "Marlon Wayans Takes the Mic",
@@ -36,6 +19,23 @@
    ],
    "draft": true,
    "expires": "2026-12-12T19:00",
+   "booked": false
+  },
+  {
+   "id": "free-drawing-the-grinch",
+   "category": "Free & Inexpensive Activities",
+   "headline": "Drawing the Grinch",
+   "time": "2026-12-09T16:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "DRAWING THE GRINCH\n\nThe Hilbert Museum is showing dozens of pieces of original art from the 1966 TV special “How the Grinch Stole Christmas!” You can see both production drawings and hand-painted animation cels.\n\n• Through Jan. 10, 2027 · Wed–Sun, 10 a.m.–5 p.m.\n• Closed Dec. 24, 25 and 31; see the museum's Visit page for other holiday closures\n• Hilbert Museum, North Wing · 167 N. Atchison St., Orange\n• Admission: Free. The museum recommends reserving online.\n• Parking: Free at the Old Towne West garage, 130 N. Lemon St.\n• Reserve: https://hilbertmuseum.org/reservations/\n\nSource: Hilbert Museum of California Art, Chapman University, Dec. 9, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Orange #AnimationArt",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-09/free-drawing-the-grinch-1.png"
+   ],
+   "alt": [
+    "Cartoon illustration of a sunny gallery with framed sketches, an animator's lightbox desk with lamp, pencils, film reels and cels, and a coastal view. Drawing the Grinch, Hilbert Museum, Orange, through Jan. 10, free admission."
+   ],
+   "draft": true,
+   "expires": "2027-01-10T17:00",
    "booked": false
   }
  ]
