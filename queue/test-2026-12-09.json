@@ -54,6 +54,23 @@
    "draft": true,
    "expires": "",
    "booked": false
+  },
+  {
+   "id": "news-two-names-one-oc-airport",
+   "category": "Local News & Important Updates",
+   "headline": "Two Names, One OC Airport",
+   "time": "2026-12-09T16:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "TWO NAMES, ONE OC AIRPORT\n\nOn Dec. 7, the airport put its restored name, Orange County Airport, on its homepage. If you still see John Wayne Airport, it’s the same place.\n\n• Booking a flight? Search SNA. The three-letter code hasn’t changed.\n• ABC7 Los Angeles reported that the exterior John Wayne sign at the airport’s administration building was removed.\n• The U.S. Department of Transportation says the FAA will keep the John Wayne name on federal aviation charts.\n\nSource: Orange County Airport, U.S. Department of Transportation (Dec. 4), ABC7 Los Angeles (Dec. 6), Aviation Week (Dec. 8).\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #SantaAna",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/a3614bc1534aa0aba99a0b3f3e1d4c0faabe379b/posts/2026-12-09/news-two-names-one-oc-airport-1.png"
+   ],
+   "alt": [
+    "Illustration of a sunlit airport terminal with vaulted ceilings, skylights and tall windows showing a jet taking off at sunset over hills. Text: Local News, Two Names, One OC Airport, Booking a flight? Search SNA, John Wayne stays on FAA charts."
+   ],
+   "draft": true,
+   "expires": "",
+   "booked": false
   }
  ]
 }
