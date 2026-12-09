@@ -80,17 +80,34 @@
    "id": "family-christmas-at-the-oc-zoo",
    "category": "Family Activities",
    "headline": "Christmas at the OC Zoo",
-   "time": "2026-12-09T08:00:00",
+   "time": "2026-12-09T06:30:00",
    "timezone": "America/Los_Angeles",
-   "text": "CHRISTMAS AT THE OC ZOO\nZoo animals receive treat-filled holiday “gifts” hidden inside Christmas trees. Kids can visit with Santa, make festive crafts and join Mrs. Claus for story time.\n\n• Saturday, Dec. 12, 10 a.m.–3 p.m.\n• OC Zoo at Irvine Regional Park, 1 Irvine Park Road, Orange\n• Admission: $2 for ages 3 and up; free for kids under 3\n• Parking: $5 per vehicle\n• No reservation needed. Zoo coupons and passes are not valid for this event.\n• Event details: https://parks.oc.gov/events/christmas-oc-zoo\n\nSource: OC Parks, Dec. 2, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #OrangeCA #OCZoo",
+   "text": "CHRISTMAS AT THE OC ZOO\nWatch the zoo animals get holiday “gifts” and treats tucked into Christmas trees. Kids can also visit Santa, hear a story from Mrs. Claus and make holiday crafts.\n\n• Saturday, Dec. 12, 10 a.m.–3 p.m.\n• OC Zoo at Irvine Regional Park, 1 Irvine Park Road, Orange\n• Admission: $2 for ages 3 and up; free for ages 2 and under. Activities are included.\n• Parking: $5 per vehicle\n• No reservations needed. Zoo passes and coupons aren’t valid for this event.\n• Event details: https://parks.oc.gov/events/christmas-oc-zoo\n\nSource: OC Parks.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #OrangeCA #OCZoo",
    "media": [
     "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/family-christmas-at-the-oc-zoo-1.png"
    ],
    "alt": [
-    "Cartoon black jaguar rests a paw on a cardboard box wrapped in blue-and-silver tree paper as two delighted kids and parents look on. Text: Christmas at the OC Zoo, Family Activities, 10 a.m.–3 p.m., $2 admission, story time with Mrs. Claus."
+    "Cartoon of a family and Mrs. Claus reading a book beside a black jaguar resting a paw on a silver gift box with blue trees, under palm trees. Christmas at the OC Zoo, story time, 10 a.m.–3 p.m., $2 ages 3+."
    ],
    "draft": true,
    "expires": "2026-12-12T15:00",
+   "booked": false
+  },
+  {
+   "id": "news-new-mental-health-campus",
+   "category": "Local News & Important Updates",
+   "headline": "New Mental Health Campus",
+   "time": "2026-12-09T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "NEW MENTAL HEALTH CAMPUS\n\nOn Dec. 7, the OC Health Care Agency announced the grand opening of its Behavioral Health Irvine Campus. The campus brings mental health care and substance use treatment together, and other services are expected to start by the end of the year.\n\n• The campus provides crisis stabilization services for children and adults, plus substance use disorder treatment.\n• The campus will serve OC residents on Medi-Cal and those who are uninsured.\n• Need help finding care now? Call OC Links at (855) 625-4657 any time, day or night.\n\nSource: OC Health Care Agency (Dec. 7, 2026), LAist (Dec. 4, 2026).\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Irvine",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/main/posts/2026-12-08/news-new-mental-health-campus-1.png"
+   ],
+   "alt": [
+    "Cartoon illustration of a modern mental health campus entrance with tall glass windows, wood paneling and dark gray walls, surrounded by flowers and palms. Text: New Mental Health Campus, crisis care, OC Links 24/7 hotline."
+   ],
+   "draft": true,
+   "expires": "2026-12-31T23:59",
    "booked": false
   },
   {
