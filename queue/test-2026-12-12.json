@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-12",
+ "test": true,
+ "posts": [
+  {
+   "id": "news-district-6-takes-its-seat",
+   "category": "Local News & Important Updates",
+   "headline": "District 6 Takes Its Seat",
+   "time": "2026-12-12T16:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "DISTRICT 6 TAKES ITS SEAT\n\nThe first District 6 election marks another milestone in Irvine's transition to district representation. Kathleen Treseder, who previously represented the whole city, took office Dec. 8 as the first councilmember elected by District 6.\n\n• District 6 voters elected Treseder to a four-year term.\n• Irvine voters still choose the mayor citywide.\n• Have a District 6 question? Email kathleentreseder@cityofirvine.org.\n\nFind your council district: cityofirvine.gov/yourdistrict\n\nSource: City of Irvine, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Irvine",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/ec58f484ccfc7309096f1f0fb31540ea69ac3de8/posts/2026-12-12/news-district-6-takes-its-seat-1.png"
+   ],
+   "alt": [
+    "Golden-hour view across the lawn, with Irvine Civic Center filling the frame. In the foreground, an unlabeled paper council-district map highlights District 6. No portraits or logos. District 6 Takes Its Seat / Kathleen Treseder took office as the first councilmember elected by District 6 voters. / Irvine City Hall · Dec. 8 / Four-year term for District 6"
+   ],
+   "draft": true,
+   "expires": "",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Local News",
+     "District 6 Takes Its Seat",
+     "Kathleen Treseder took office as the first councilmember elected by District 6 voters.",
+     "Irvine City Hall · Dec. 8",
+     "Four-year term for District 6",
+     "Mayor still elected citywide",
+     "cityofirvine.gov/yourdistrict"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: City of Irvine",
+     ""
+    ]
+   ],
+   "source": "packages/test-paint-only/01-news.json"
+  }
+ ]
+}
