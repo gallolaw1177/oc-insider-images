@@ -38,6 +38,39 @@
      "gardengrovepd"
     ]
    }
+  },
+  {
+   "id": "checkpoints-saturday-night-dui-checkpoints",
+   "category": "DUI & License Checkpoints",
+   "headline": "Saturday Night DUI Checkpoints",
+   "time": "2026-12-12T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "SATURDAY NIGHT DUI CHECKPOINTS\nPolice in Irvine and Garden Grove will run DUI checkpoints Saturday night. Each one ends early Sunday morning.\n\n• Irvine: Sat., Dec. 12, 7 PM–2 AM, near Bake Parkway and Rockfield Boulevard\n• Garden Grove: Sat., Dec. 12, 8 PM–3 AM, location not disclosed\n\nIrvine police advise that anyone planning to drink should arrange a safe ride before leaving home.\n\nSources: Irvine Police Department and Orange County Tribune (Garden Grove), Dec. 11, 2026.\nAI-generated editorial illustration.\n\n@irvinepolice @gardengrovepd\n\n#OrangeCounty #OrangeCountyInsider #Irvine #GardenGrove #DriveSober",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/fed75e86f37c60bd52e2df94296f9d585ac0afc5/posts/2026-12-11/checkpoints-saturday-night-dui-checkpoints-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/fed75e86f37c60bd52e2df94296f9d585ac0afc5/posts/2026-12-11/checkpoints-saturday-night-dui-checkpoints-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/fed75e86f37c60bd52e2df94296f9d585ac0afc5/posts/2026-12-11/checkpoints-saturday-night-dui-checkpoints-3.png"
+   ],
+   "alt": [
+    "Dusk DUI checkpoint with a police car, officers in vests, cones and a sedan under palms and mountains. Saturday Night DUI Checkpoints, Irvine & Garden Grove, Dec. 12, plan a sober ride.",
+    "Irvine DUI checkpoint at dusk: officer waving cars past cones, an orange sign reading DUI Checkpoint Ahead, Irvine monument. Sat., Dec. 12, 7 PM–2 AM, near Bake Pkwy. & Rockfield Blvd.",
+    "Garden Grove DUI checkpoint at dusk with officer, cones, police lights, a Checkpoint Ahead sign and Garden Grove monument. Sat., Dec. 12, 8 PM–3 AM, plan a sober ride."
+   ],
+   "draft": true,
+   "expires": "2026-12-13T03:00",
+   "booked": false,
+   "tags": [
+    "irvinepolice",
+    "gardengrovepd"
+   ],
+   "slide_tags": {
+    "1": [
+     "irvinepolice"
+    ],
+    "2": [
+     "gardengrovepd"
+    ]
+   }
   }
  ]
 }
