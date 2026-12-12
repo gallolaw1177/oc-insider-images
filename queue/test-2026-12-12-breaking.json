@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-12",
+ "test": true,
+ "posts": [
+  {
+   "id": "breaking-district-6-takes-its-seat",
+   "category": "Breaking News",
+   "headline": "District 6 Takes Its Seat",
+   "time": "2026-12-12T00:50:00",
+   "timezone": "America/Los_Angeles",
+   "text": "DISTRICT 6 TAKES ITS SEAT\n\nThe first District 6 election marks another milestone in Irvine's transition to district representation. Kathleen Treseder, who previously represented the whole city, took office Dec. 8 as the first councilmember elected by District 6.\n\n• District 6 voters elected Treseder to a four-year term.\n• Irvine voters still choose the mayor citywide.\n• Have a District 6 question? Email kathleentreseder@cityofirvine.org.\n\nFind your council district: cityofirvine.gov/yourdistrict\n\nSource: City of Irvine, Dec. 8, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Irvine",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/a145f8977df8985f431aad1a3d8e629b83a1e7ce/posts/2026-12-12/breaking-district-6-takes-its-seat-1.png"
+   ],
+   "alt": [
+    "Illustrated Irvine City Hall with tan banded wings, curved glass entrance, lawn, palms and hills, plus a District 6 map. Text: District 6 Takes Its Seat, Breaking News, Irvine City Hall Dec. 8, four-year term."
+   ],
+   "draft": true,
+   "expires": "",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {}
+  }
+ ]
+}
