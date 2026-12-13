@@ -63,6 +63,56 @@
     ]
    ],
    "source": "packages/test-paint-only-2/01-news.json"
+  },
+  {
+   "id": "beaches-loop-the-lake-at-peters-canyon",
+   "category": "Beaches, Parks & Hikes",
+   "headline": "Loop the Lake at Peters Canyon",
+   "time": "2026-12-12T20:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "LOOP THE LAKE AT PETERS CANYON\n\nPeters Canyon Regional Park in Orange has trail loops around a reservoir, from an easy trail to a 5.7-mile ridge loop. Dogs and horses are welcome.\n\n📍 8548 E. Canyon View Ave., Orange\n🕖 Daily, 7 a.m. to sunset (the parking lot closes at sunset too)\n🥾 North Loop: 2.5 miles. East Ridge Loop: 5.7 miles. Peters Canyon Trail is rated easy.\n🐕 Dogs on a 6-foot maximum leash at all times\n🅿️ OC Parks fees, including parking, change Jan. 1, 2027.\n⚠️ Trails may be closed for up to three days after rain, and cars left after sunset can be cited and locked in.\n\nGot a favorite loop out there? Tell us below.\n\nSource: OC Parks, Dec. 12, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #Orange #PetersCanyon",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8db3e718e19b4265d12a02494d3041082af5bb68/posts/2026-12-12/beaches-loop-the-lake-at-peters-canyon-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8db3e718e19b4265d12a02494d3041082af5bb68/posts/2026-12-12/beaches-loop-the-lake-at-peters-canyon-2.png"
+   ],
+   "alt": [
+    "A wide dirt trail curving around a calm reservoir ringed by eucalyptus and sage-covered hills in Peters Canyon, Orange, with a small hiker and leashed dog in the distance, bright winter morning. Loop the Lake at Peters Canyon / Orange · Open daily 7 a.m.",
+    "A ridge-top dirt trail on the East Ridge of Peters Canyon looking down over the reservoir and green hills toward Orange County, a tiny hiker on the path, clear blue sky. Before You Go / Daily 7 a.m. to sunset / North Loop: 2.5 miles / East Ridge Loop: 5.7 miles"
+   ],
+   "draft": true,
+   "expires": "2026-12-31T23:59",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Beaches, Parks & Hikes",
+     "Loop the Lake at Peters Canyon",
+     "Orange · Open daily 7 a.m."
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Beaches, Parks & Hikes",
+     "Before You Go",
+     "Daily 7 a.m. to sunset",
+     "North Loop: 2.5 miles",
+     "East Ridge Loop: 5.7 miles",
+     "Dogs OK on a 6-ft. max leash"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: OC Parks",
+     "1/2"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: OC Parks",
+     "2/2"
+    ]
+   ],
+   "source": "packages/test-2026-12-12/03-beaches.json"
   }
  ]
 }
