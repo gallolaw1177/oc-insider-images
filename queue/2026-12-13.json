@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-13",
+ "test": false,
+ "posts": [
+  {
+   "id": "sports-gauthier-s-goal-tear-leads-the-nhl",
+   "category": "Local Sports & Fan Experiences",
+   "headline": "Gauthier's Goal Tear Leads the NHL",
+   "time": "2026-12-13T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "GAUTHIER'S GOAL TEAR LEADS THE NHL\n\nDucks forward Cutter Gauthier has 23 goals since Nov. 1, the most of any NHL player in that stretch, per the Ducks. Anaheim fell 3-2 in overtime at Buffalo on Saturday but has earned points in five of its last six games.\n\n- Gauthier: team-leading 27 goals, second among NHL skaters\n- Defenseman Stian Solberg: 12 points (4-8=12) in his first 12 NHL games\n- Ducks record: 15-16-3 (33 points)\n- Next: today, Sunday, Dec. 13, at Toronto, 4 p.m. PST\n\nCatch the road-trip finale this afternoon.\n\nSource: Anaheim Ducks (NHL.com), Dec. 13, 2026.\nAI-generated editorial illustration.\n\n@anaheimducks\n\n#OrangeCounty #OrangeCountyInsider #Anaheim #AnaheimDucks",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c82981c581eaa644347c0025bf352570b6ca4c0a/posts/2026-12-13/sports-gauthier-s-goal-tear-leads-the-nhl-1.png"
+   ],
+   "alt": [
+    "A generic hockey forward in an orange and black jersey with no logo or number, firing a puck into the net in a packed arena, red goal light flashing, cinematic semi-realistic sports illustration, crowd small and blurred. Gauthier's Goal Tear Leads the NHL / Anaheim Ducks · Dec. 13 / 23 goals since Nov. 1, tops in NHL / 27 goals this season, team high"
+   ],
+   "draft": false,
+   "expires": "2026-12-13T16:00",
+   "booked": false,
+   "tags": [
+    "anaheimducks"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Local Sports",
+     "Gauthier's Goal Tear Leads the NHL",
+     "Anaheim Ducks · Dec. 13",
+     "23 goals since Nov. 1, tops in NHL",
+     "27 goals this season, team high",
+     "Today at Toronto, 4 p.m. PST"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Anaheim Ducks (NHL.com)",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-13/02-sports.json"
+  },
+  {
+   "id": "gems-a-26-acre-garden-on-campus",
+   "category": "Hidden Gems",
+   "headline": "A 26-Acre Garden on Campus",
+   "time": "2026-12-13T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "A 26-ACRE GARDEN ON CAMPUS\n\nTucked into the northeast corner of the Cal State Fullerton campus, the Fullerton Arboretum is a 26-acre botanical garden with a Level IV ArbNet accreditation and hummingbird hotspots.\n\n- Hours: Monday to Sunday, 9 a.m. to 4 p.m.\n- Admission: $5 suggested donation per person (cash, check or card)\n- Where: 1900 Associated Rd., Fullerton\n- Parking: at the Arboretum and adjacent Lot G, paid through ParkMobile\n- It follows the CSUF holiday calendar, so check arboretum.fullerton.edu for winter break closures before you go.\n\nA good stop for a slow Sunday walk before the holidays.\n\nSource: Fullerton Arboretum, Dec. 13, 2026.\nAI-generated editorial illustration.\n\n@arboretumatcsuf\n\n#OrangeCounty #OrangeCountyInsider #Fullerton #FullertonArboretum",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c82981c581eaa644347c0025bf352570b6ca4c0a/posts/2026-12-13/gems-a-26-acre-garden-on-campus-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c82981c581eaa644347c0025bf352570b6ca4c0a/posts/2026-12-13/gems-a-26-acre-garden-on-campus-2.png"
+   ],
+   "alt": [
+    "Wide sunny view of a winding garden path through lush botanical beds, a small pond and tall trees at the Fullerton Arboretum, a couple strolling small in the distance. A 26-Acre Garden on Campus / Fullerton · Open daily",
+    "Close-up of colorful garden beds with a hummingbird hovering by flowers along a shaded path, a children's garden corner with a small family in the background. Fullerton Arboretum / Daily, 9 a.m. to 4 p.m. / $5 suggested donation / 1900 Associated Rd., Fullerton"
+   ],
+   "draft": false,
+   "expires": "2026-12-23T16:00",
+   "booked": false,
+   "tags": [
+    "arboretumatcsuf"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Hidden Gems",
+     "A 26-Acre Garden on Campus",
+     "Fullerton · Open daily"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Hidden Gems",
+     "Fullerton Arboretum",
+     "Daily, 9 a.m. to 4 p.m.",
+     "$5 suggested donation",
+     "1900 Associated Rd., Fullerton",
+     "Paid parking via ParkMobile"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Fullerton Arboretum",
+     "1/2"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Fullerton Arboretum",
+     "2/2"
+    ]
+   ],
+   "source": "packages/2026-12-13/01-gems.json"
+  }
+ ]
+}
