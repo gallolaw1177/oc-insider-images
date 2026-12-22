@@ -50,9 +50,9 @@
    "timezone": "America/Los_Angeles",
    "text": "HOLIDAY SHOWS, TEA AND LIGHTS\n\nThe holiday fun in North OC keeps going the weekend after Christmas.\n\n• Knott's Merry Farm: runs through Jan. 3 at Knott's Berry Farm, 8039 Beach Blvd., Buena Park. Included with park admission; park tickets from $69 online (taxes may apply). Hours vary by day: sixflags.com/knotts/events/merry-farm\n• Scrooge! The Musical: Sat., Dec. 26, at 2 and 7 p.m. and Sun., Dec. 27, at 2 p.m. at the Chance Theater, 5522 E. La Palma Ave., Anaheim. Ages 4 and up; children under 4 aren't admitted. 2 hours, 15 minutes. Tickets: chancetheater.com/production/scrooge2026\n• Christmas Tea at Story: through Jan. 31 at Story, 8150 E. Santa Ana Canyon Rd., Anaheim. $45 adults (tea tower, a pot of tea and a glass of sparkling wine); $25 kids under 12 (kids tea tower and a small unicorn lemonade). Book: opentable.com/r/story-anaheim\n\nSource: Knott's Berry Farm, Chance Theater, Story, Dec. 22, 2026.\nAI-generated editorial illustration.\n\n@knottsberryfarm @storyanaheim\n\n#OrangeCounty #OrangeCountyInsider #Anaheim #BuenaPark",
    "media": [
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/52f515bef013e648f9b59ea4c303f2a549d7cb0f/posts/2026-12-22/weekend-holiday-shows-tea-and-lights-1.png",
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/52f515bef013e648f9b59ea4c303f2a549d7cb0f/posts/2026-12-22/weekend-holiday-shows-tea-and-lights-2.png",
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/52f515bef013e648f9b59ea4c303f2a549d7cb0f/posts/2026-12-22/weekend-holiday-shows-tea-and-lights-3.png"
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/89a62a2293d11e5b13cf49c561a15962f7f7a564/posts/2026-12-22/weekend-holiday-shows-tea-and-lights-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/89a62a2293d11e5b13cf49c561a15962f7f7a564/posts/2026-12-22/weekend-holiday-shows-tea-and-lights-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/89a62a2293d11e5b13cf49c561a15962f7f7a564/posts/2026-12-22/weekend-holiday-shows-tea-and-lights-3.png"
    ],
    "alt": [
     "Knott's Berry Farm's Old West Ghost Town at dusk, wooden storefronts and a giant Christmas tree glowing with colorful holiday lights, a family small in the foreground; no characters. Holiday Shows, Tea and Lights / Anaheim & Buena Park · Dec. 26-27 / Knott's Merry Farm / Runs through Jan. 3",
@@ -110,7 +110,7 @@
      "3/3"
     ]
    ],
-   "source": "packages/2026-12-22-extra/01-weekend-north-oc.json"
+   "source": "packages/2026-12-22-repaint-125123/01-weekend-north-oc.json"
   }
  ]
 }
