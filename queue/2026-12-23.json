@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-23",
+ "test": false,
+ "posts": [
+  {
+   "id": "free-2-holiday-rides",
+   "category": "Free & Inexpensive Activities",
+   "headline": "$2 Holiday Rides",
+   "time": "2026-12-23T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "$2 HOLIDAY RIDES\n\nSanta's Express Train and the Reindeer Carousel are running at South Coast Plaza for the holidays, and each ride is $2.\n\n• Santa's Express Train: Crate & Barrel Wing, level 2, Nov. 20 to Jan. 1, open all center hours\n• Reindeer Carousel: Carousel Court, open all center hours during the holidays\n• Price: $2 per ride; credit, debit, Apple Pay or South Coast Plaza gift cards (no cash)\n• A ride is free with any Santa photo purchase\n• Train limit: children over 42 inches tall or 70 lbs. can't ride\n• Center hours: Dec. 24, 10 a.m. to 4 p.m.; closed Dec. 25\n• Where: 3333 Bristol St., Costa Mesa\n• Info: southcoastplaza.com/holiday\n\nA cheap holiday-week outing for little ones.\n\nSource: South Coast Plaza, Dec. 23, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #CostaMesa #SouthCoastPlaza",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/88b2c3e262cad0e35bfe12d944da57a851114285/posts/2026-12-23/free-2-holiday-rides-1.png"
+   ],
+   "alt": [
+    "Inside a bright upscale shopping center decorated for the holidays: a vintage carousel with horses dressed as reindeer with antlers spinning in the foreground, a small red kiddie train with smiling young kids rolling past, garlands and twinkling lights, small parents watching. $2 Holiday Rides / South Coast Plaza · Thru Jan. 1 / Train and carousel: $2 a ride / Closed Christmas Day"
+   ],
+   "draft": false,
+   "expires": "2027-01-01T18:00",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Free & Inexpensive",
+     "$2 Holiday Rides",
+     "South Coast Plaza · Thru Jan. 1",
+     "Train and carousel: $2 a ride",
+     "Closed Christmas Day"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: South Coast Plaza",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-23/03-free.json"
+  },
+  {
+   "id": "seasonal-two-nightly-light-shows-in-irvine",
+   "category": "Seasonal Experiences",
+   "headline": "Two Nightly Light Shows in Irvine",
+   "time": "2026-12-23T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "TWO NIGHTLY LIGHT SHOWS IN IRVINE\n\nIrvine Spectrum Center has two holiday light shows running every night through Jan. 3, 2027, each with a show every 30 minutes.\n\n• Palm Lights, Musical Delights: near Dave & Busters, 5:15 to 9:30 p.m., shows every 30 minutes\n• Nightly Tree Lighting: SunWheel Court, 5 to 11 p.m., shows every 30 minutes\n• Through: Jan. 3, 2027\n• Where: Irvine Spectrum Center, 670 Spectrum Center Dr., Irvine\n• Info: irvinespectrumcenter.com\n\nThe center notes dates and times are subject to change.\n\nSource: Irvine Spectrum Center, Dec. 23, 2026.\nAI-generated editorial illustration.\n\n@irvinespectrumcenter\n\n#OrangeCounty #OrangeCountyInsider #Irvine #IrvineSpectrum",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/88b2c3e262cad0e35bfe12d944da57a851114285/posts/2026-12-23/seasonal-two-nightly-light-shows-in-irvine-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/88b2c3e262cad0e35bfe12d944da57a851114285/posts/2026-12-23/seasonal-two-nightly-light-shows-in-irvine-2.png"
+   ],
+   "alt": [
+    "Night at an open-air Southern California outdoor mall: a row of tall palm trees glowing with bright colorful synchronized lights, Mediterranean-style storefronts, small strolling families below. Two Nightly Light Shows in Irvine / Irvine Spectrum · Thru Jan. 3 / Every 30 minutes",
+    "A giant decorated Christmas tree sparkling with lights in a plaza at night, a lit Ferris wheel rising behind it, small onlookers watching. Holiday Light Shows / Palm Lights, Musical Delights / Nightly, 5:15 - 9:30 PM / Near Dave & Busters"
+   ],
+   "draft": false,
+   "expires": "2027-01-03T21:30",
+   "booked": false,
+   "tags": [
+    "irvinespectrumcenter"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Seasonal Experiences",
+     "Two Nightly Light Shows in Irvine",
+     "Irvine Spectrum · Thru Jan. 3",
+     "Every 30 minutes"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Seasonal Experiences",
+     "Holiday Light Shows",
+     "Palm Lights, Musical Delights",
+     "Nightly, 5:15 - 9:30 PM",
+     "Near Dave & Busters",
+     "Nightly Tree Lighting",
+     "Nightly, 5 - 11 PM",
+     "SunWheel Court"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Irvine Spectrum Center",
+     "1/2"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Irvine Spectrum Center",
+     "2/2"
+    ]
+   ],
+   "source": "packages/2026-12-23/05-seasonal.json"
+  },
+  {
+   "id": "datenight-wine-cruise-date-in-dana-point",
+   "category": "Date Nights & Nightlife",
+   "headline": "Wine Cruise Date in Dana Point",
+   "time": "2026-12-23T11:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "WINE CRUISE DATE IN DANA POINT\n\nDana Wharf runs a 90-minute evening wine cruise in Dana Point Harbor, year-round, every Friday and Sunday night. It's 21+.\n\n• When: Fridays and Sundays, 5:30 to 7 p.m.\n• Price: $62.54 per adult (ages 21+)\n• Includes: four tastes of wine from The Organic Cellar; cheese, crackers, fresh fruit and nuts; wine hosts; full cash bar\n• Where: Dana Wharf, 34675 Golden Lantern, Dana Point\n• Check-in has moved to the trailers next to the Dana Point Harbor Parking Structure\n• Book: danawharf.com\n\nA date night on the water. Check danawharf.com for holiday sailings.\n\nSource: Dana Wharf, Dec. 23, 2026.\nAI-generated editorial illustration.\n\n@danawharf\n\n#OrangeCounty #OrangeCountyInsider #DanaPoint #DateNight",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/88b2c3e262cad0e35bfe12d944da57a851114285/posts/2026-12-23/datenight-wine-cruise-date-in-dana-point-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/88b2c3e262cad0e35bfe12d944da57a851114285/posts/2026-12-23/datenight-wine-cruise-date-in-dana-point-2.png"
+   ],
+   "alt": [
+    "Golden sunset over Dana Point Harbor: a white cruise boat gliding past moored sailboats and the rocky breakwater, warm sky. Wine Cruise Date in Dana Point / Dana Point Harbor · 21+",
+    "Close-up on the boat's deck at dusk: four small wine glasses with tastes of red and white wine beside a board of cheese, crackers, fresh fruit and nuts, harbor lights behind, a small couple toasting in the background. Evening Wine Cruise / Fri. & Sun., 5:30 - 7 PM / $62.54 per adult, ages 21+ / Four wine tastes, cheese platter"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [
+    "danawharf"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Date Nights",
+     "Wine Cruise Date in Dana Point",
+     "Dana Point Harbor · 21+"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Date Nights",
+     "Evening Wine Cruise",
+     "Fri. & Sun., 5:30 - 7 PM",
+     "$62.54 per adult, ages 21+",
+     "Four wine tastes, cheese platter",
+     "34675 Golden Lantern"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Dana Wharf",
+     "1/2"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Dana Wharf",
+     "2/2"
+    ]
+   ],
+   "source": "packages/2026-12-23/04-datenight.json"
+  }
+ ]
+}
