@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-23",
+ "test": false,
+ "posts": [
+  {
+   "id": "breaking-king-tide-coastal-flood-warning",
+   "category": "Breaking News",
+   "headline": "King Tide Coastal Flood Warning",
+   "time": "2026-12-23T10:35:00",
+   "timezone": "America/Los_Angeles",
+   "text": "KING TIDE COASTAL FLOOD WARNING\n\nThe National Weather Service has a coastal flood warning in effect for the Orange County coast through 3 p.m. Friday. Tides along the OC coast could top 8 feet from Wednesday through Dec. 25, with the highest tide expected Christmas Eve morning.\n\n• Where: Orange County coastal areas\n• Peak: Thursday, Dec. 24 (morning)\n• Numerous roads may close\n• Newport Beach: free prefilled sandbags at the Corporation Yard, 592 Superior Ave., 7 a.m. to 4 p.m. through today (Wed., Dec. 23), while supplies last\n• Newport Beach updates: NewportBeachCA.gov/ElNino\n• Huntington Beach will post any street closures on its social media channels\n\nMove vehicles away from flood-prone areas, and don't drive around barricades or through water of unknown depth. In an emergency, call 911.\n\nSource: National Weather Service, ABC7, Los Angeles Times, City of Newport Beach, City of Huntington Beach, Dec. 22-23, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #NewportBeach #HuntingtonBeach #KingTides",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8a670ed69b3a5d1b56d080da7c98fa98c0da83eb/posts/2026-12-23/breaking-king-tide-coastal-flood-warning-1.png"
+   ],
+   "alt": [
+    "Dramatic dawn view of Newport Harbor and the Balboa Peninsula at an extremely high king tide: water lapping at the top of a seawall, a tall sand berm and stacked sandbags along a beachfront street, orange cones and a road-closed barricade, harbor homes and docks behind, moody winter sky; no people. King Tide Coastal Flood Warning / The OC coast is under a coastal flood warning as king tides peak Thursday. / OC Coast · Through Fri. afternoon / Tides could top 8 feet"
+   ],
+   "draft": false,
+   "expires": "2026-12-25T15:00",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Breaking News",
+     "King Tide Coastal Flood Warning",
+     "The OC coast is under a coastal flood warning as king tides peak Thursday.",
+     "OC Coast · Through Fri. afternoon",
+     "Tides could top 8 feet",
+     "Highest tide Thursday, Dec. 24",
+     "Don't drive through floodwater"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: National Weather Service (via Defcon Level) and others",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-23-breaking/01-breaking.json"
+  }
+ ]
+}
