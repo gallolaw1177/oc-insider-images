@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-24",
+ "test": false,
+ "posts": [
+  {
+   "id": "concerts-ukulele-virtuoso-at-the-coach-house",
+   "category": "Concerts & Entertainment",
+   "headline": "Ukulele Virtuoso at The Coach House",
+   "time": "2026-12-24T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "UKULELE VIRTUOSO AT THE COACH HOUSE\n\nHawai'i-born ukulele virtuoso Jake Shimabukuro plays The Coach House in San Juan Capistrano next month. The venue says that over the past two decades he \"has proved that there isn't a style of music that he can't play.\"\n\n📅 Thursday, Jan. 14, 2027\n🕗 Doors 6 PM, show 8 PM\n🎟️ $48 cash tickets, $57.44 online\n📍 The Coach House, 33157 Camino Capistrano, San Juan Capistrano\n🔗 TheCoachHouse.com (the venue says to buy only from TheCoachHouse.com or TicketWeb.com)\n\nShow dates are subject to change, so check the venue's page before you go.\n\nSource: The Coach House, Dec. 24, 2026.\nAI-generated editorial illustration.\n\n@coach_house\n\n#OrangeCounty #OrangeCountyInsider #SanJuanCapistrano #LiveMusic",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/19475b2cc9e0edb3d39ad19f2c5da14be419fb49/posts/2026-12-24/concerts-ukulele-virtuoso-at-the-coach-house-1.png"
+   ],
+   "alt": [
+    "A generic cartoon musician playing a ukulele in a warm spotlight on The Coach House's small club stage, close-up and big, with small silhouetted diners at tables in the foreground. Ukulele Virtuoso at The Coach House / San Juan Capistrano · Jan. 14 / Thu., Jan. 14 · Show 8 PM / Doors open 6 PM"
+   ],
+   "draft": false,
+   "expires": "2027-01-14T20:00",
+   "booked": false,
+   "tags": [
+    "coach_house"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Concerts & Shows",
+     "Ukulele Virtuoso at The Coach House",
+     "San Juan Capistrano · Jan. 14",
+     "Thu., Jan. 14 · Show 8 PM",
+     "Doors open 6 PM",
+     "$48 cash · $57.44 online"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: The Coach House",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-24/03-concerts.json"
+  }
+ ]
+}
