@@ -184,6 +184,45 @@
     ]
    ],
    "source": "packages/2026-12-28-flock/03-controversies.json"
+  },
+  {
+   "id": "controversies-officer-charged-over-flock-searches",
+   "category": "OC Controversies, Scandals & Accountability",
+   "headline": "Officer Charged Over Flock Searches",
+   "time": "2026-12-24T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "OFFICER CHARGED OVER FLOCK SEARCHES\n\nA Newport Beach police officer has been charged with six felonies for allegedly using the department's Flock license plate reader cameras to track his ex-wife and teenage daughter, according to the Orange County District Attorney's Office.\n\n• Who: Erik Geoffroy, 43, of Newport Beach, with the Newport Beach Police Department since 2018, according to the DA\n• Charges: six felony counts of computer access and fraud, announced by the DA Dec. 18\n• What's alleged: more than 1,000 Flock searches between June 2024 and June 2026 on four license plates tied to his ex-wife and daughter, according to prosecutors, who say he entered unrelated report numbers or crimes as the reason for the searches\n• Penalty: up to six years and four months in state prison if convicted on all counts, the DA says\n• Next: arraignment Feb. 4, 2027\n\n\"No law enforcement officer is above the law,\" District Attorney Todd Spitzer said.\n\nThese are charges, not a conviction. No response from Geoffroy or the department had been reported.\n\nSource: Orange County District Attorney's Office, NBC Los Angeles (Dec. 18, 2026), FOX 11 Los Angeles (Dec. 19, 2026).\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #NewportBeach",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8a86c7a455ea3dd860aad1cf2919017f8d6d7080/posts/2026-12-23/controversies-officer-charged-over-flock-searches-1.png"
+   ],
+   "alt": [
+    "A dramatic dusk view of a palm-lined Newport Beach street with a small solar-powered license plate reader camera on a pole in the foreground, a police patrol car parked far down the street, and a stack of court papers with a gavel as symbolic elements; no logos, no readable plates, no people's faces. Officer Charged Over Flock Searches / DA says he ran 1,000+ searches to track his ex-wife and daughter. / Newport Beach · Announced Dec. 18 / 6 felony counts, computer fraud"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "OC Controversies",
+     "Officer Charged Over Flock Searches",
+     "DA says he ran 1,000+ searches to track his ex-wife and daughter.",
+     "Newport Beach · Announced Dec. 18",
+     "6 felony counts, computer fraud",
+     "Arraignment Feb. 4, 2027",
+     "Up to 6 yrs, 4 mos if convicted"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Orange County District Attorney's Office and others",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-28-flock-v2/03-controversies.json"
   }
  ]
 }
