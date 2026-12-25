@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-25",
+ "test": false,
+ "posts": [
+  {
+   "id": "news-free-oc-bus-rides-on-new-year-s-eve",
+   "category": "Local News & Important Updates",
+   "headline": "Free OC Bus Rides on New Year's Eve",
+   "time": "2026-12-25T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "FREE OC BUS RIDES ON NEW YEAR'S EVE\n\nHeading out to ring in 2027? OCTA will offer free rides on all OC Bus routes on New Year's Eve night.\n\n• When: 6 p.m. Thursday, Dec. 31, 2026, through 2:30 a.m. Friday, Jan. 1, 2027\n• Where: all OC Bus routes\n• Details: ocbus.com/RideFree\n\nPlan your route ahead of time and get home safe.\n\nSource: Orange County Transportation Authority, Dec. 22, 2026.\nAI-generated editorial illustration.\n\n@goOCTA\n\n#OrangeCounty #OrangeCountyInsider #OCTA #NewYearsEve",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/03666f6c0ffdd3d799e969980c99255ce7983b5b/posts/2026-12-25/news-free-oc-bus-rides-on-new-year-s-eve-1.png"
+   ],
+   "alt": [
+    "A modern city transit bus with a glowing destination sign pulling up to a lit bus stop on a wide palm-lined Orange County boulevard at dusk, colorful New Year's Eve fireworks bursting in the sky, a few small riders boarding; no logos or brand names. Free OC Bus Rides on New Year's Eve / OCTA will waive fares on every OC Bus route on New Year's Eve night. / All OC Bus routes · Dec. 31 / 6 PM Dec. 31 to 2:30 AM Jan. 1"
+   ],
+   "draft": false,
+   "expires": "2027-01-01T02:30",
+   "booked": false,
+   "tags": [
+    "goOCTA"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Local News",
+     "Free OC Bus Rides on New Year's Eve",
+     "OCTA will waive fares on every OC Bus route on New Year's Eve night.",
+     "All OC Bus routes · Dec. 31",
+     "6 PM Dec. 31 to 2:30 AM Jan. 1",
+     "Free on all OC Bus routes",
+     "ocbus.com/RideFree"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Orange County Transportation Authority",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-25/02-news.json"
+  },
+  {
+   "id": "coffee-roasted-daily-at-k-an-coffee",
+   "category": "Coffee Shops & Bakeries",
+   "headline": "Roasted Daily at Kéan Coffee",
+   "time": "2026-12-25T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "ROASTED DAILY AT KÉAN COFFEE\n\nKéan Coffee calls itself an independent coffeehouse operator and micro-roaster, with coffee craft roasted daily. Owners Martin and Karen Diedrich run two Orange County shops.\n\n• Newport Beach: 2043 Westcliff Dr. #100\n• Tustin: 13681 Newport Ave. #14\n• Posted hours: 6 a.m. to 8 p.m., Sunday through Saturday\n• Espresso: the Golden Mean Espresso Blend\n• Featured on the shop's site now: Mexico Chiapas Washed and Colombia Gesha Finca El Jardin Washed\n\nHoliday hours can change, so check with the shop before you head over.\n\nSource: Kéan Coffee, Visit Newport Beach, Dec. 25, 2026.\nAI-generated editorial illustration.\n\n@keancoffee\n\n#OrangeCounty #OrangeCountyInsider #NewportBeach #Tustin",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/03666f6c0ffdd3d799e969980c99255ce7983b5b/posts/2026-12-25/coffee-roasted-daily-at-k-an-coffee-1.png"
+   ],
+   "alt": [
+    "Close-up of a latte with foam art and a small espresso cup on a wooden coffee-bar counter, a coffee roaster drum and shelves of bean bags behind, warm morning light through the shop windows on a sunny Newport Beach street; no ocean, no logos. Roasted Daily at Kéan Coffee / Newport Beach & Tustin / 2043 Westcliff Dr., Newport Beach / 6 AM - 8 PM daily"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [
+    "keancoffee"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Coffee & Bakeries",
+     "Roasted Daily at Kéan Coffee",
+     "Newport Beach & Tustin",
+     "2043 Westcliff Dr., Newport Beach",
+     "6 AM - 8 PM daily",
+     "Golden Mean Espresso Blend"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Kéan Coffee, Visit Newport Beach",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-25/03-coffee.json"
+  }
+ ]
+}
