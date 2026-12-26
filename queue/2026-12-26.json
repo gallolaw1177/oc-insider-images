@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-26",
+ "test": false,
+ "posts": [
+  {
+   "id": "beaches-dig-for-fossils-on-a-new-trail",
+   "category": "Beaches, Parks & Hikes",
+   "headline": "Dig for Fossils on a New Trail",
+   "time": "2026-12-26T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "DIG FOR FOSSILS ON A NEW TRAIL\n\nOC Parks opened the new Wondrous Watershed Trail at Aliso and Wood Canyons Wilderness Park on Dec. 22. You can dig for fossils, see a replica fossil of Desmostylus, an ancient marine mammal, and view a model of the Aliso Creek watershed up close.\n\n• Where: Aliso and Wood Canyons Wilderness Park, 28373 Alicia Parkway, Laguna Niguel\n• Park hours: 7 a.m. to sunset (the parking lot closes at sunset)\n• Visitor Center: Mon.-Fri. 9 a.m.-3:30 p.m., Sat.-Sun. 9 a.m.-2 p.m.\n• Parking: $3 a day in the Awma Road lot; enter and exit via Alicia Parkway only. Parking at all OC Parks regional and wilderness parks goes to $5 per vehicle a day on Jan. 1, 2027\n• The park has more than 30 miles of official trails\n• Trails may be closed for three days or more following rain\n\nSource: OC Parks.\nAI-generated image.\n\n#OrangeCounty #OrangeCountyInsider #LagunaNiguel #OCParks",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/defbf4bb11591af3e133f64e49301a0658681e55/posts/2026-12-26/beaches-dig-for-fossils-on-a-new-trail-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/defbf4bb11591af3e133f64e49301a0658681e55/posts/2026-12-26/beaches-dig-for-fossils-on-a-new-trail-2.png"
+   ],
+   "alt": [
+    "Close-up of a sandy fossil dig pit along a new interpretive trail, small brushes and a half-uncovered fossil bone in the sand, a life-size replica fossil skeleton of an ancient hippo-like marine mammal on display beside it, a couple of kids small in the background, golden chaparral hills and sycamores of an inland canyon under a bright blue sky, no ocean. Dig for Fossils on a New Trail / Laguna Niguel · Opened Dec. 22",
+    "A tabletop relief model of a creek watershed with a little blue creek winding through green canyons, set on a wide dirt interpretive trail with wooden benches, oak and sycamore trees and rolling chaparral hills behind in warm winter sunshine, no ocean. Wondrous Watershed Trail / Fossil dig and Desmostylus replica / Park open 7 AM to sunset / Parking $3 a day, $5 from Jan. 1"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Beaches, Parks & Hikes",
+     "Dig for Fossils on a New Trail",
+     "Laguna Niguel · Opened Dec. 22"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Beaches, Parks & Hikes",
+     "Wondrous Watershed Trail",
+     "Fossil dig and Desmostylus replica",
+     "Park open 7 AM to sunset",
+     "Parking $3 a day, $5 from Jan. 1",
+     "28373 Alicia Pkwy, Laguna Niguel"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: OC Parks",
+     "1/2"
+    ],
+    [
+     "AI-generated image • Sources: OC Parks",
+     "2/2"
+    ]
+   ],
+   "source": "packages/2026-12-26/03-beaches.json"
+  }
+ ]
+}
