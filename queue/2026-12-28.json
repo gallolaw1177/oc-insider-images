@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-28",
+ "test": false,
+ "posts": [
+  {
+   "id": "seasonal-gray-whale-season-is-here",
+   "category": "Seasonal Experiences",
+   "headline": "Gray Whale Season Is Here",
+   "time": "2026-12-28T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "GRAY WHALE SEASON IS HERE\n\nNewport Landing says late December through April lines up with the California gray whale migration along the Orange County coast. Here are two harbor cruises to try this winter.\n\n🐋 Newport Landing Whale Watching (Newport Beach)\n• Nov.-Feb. departures 9 a.m., 12 p.m. and 2:30 p.m.; more times in the online booking widget\n• Adults (13-59) $41 weekdays, $45 weekends and holidays; ages 3-12 and seniors 60+ $33/$37; ages 0-2 $8\n• 309 Palm St. #A, Newport Beach\n• newportwhales.com\n\n🐋 Capt. Dave's Dolphin & Whale Safari (Dana Point)\n• Signature Safari is 2 ½ hours; trips depart daily from Dana Point Harbor\n• Adults 13+ $100, children 1-12 $70 (online prices are lower)\n• Departure times vary; check the online calendar\n• 24440 Dana Point Harbor Drive, Dana Point\n• dolphinsafari.com\n\nTag your whale-watching crew.\n\nSource: Newport Landing Whale Watching, Capt. Dave's Dolphin & Whale Safari, Dec. 28, 2026.\nAI-generated image.\n\n@captdaveswhalewatching\n\n#OrangeCounty #OrangeCountyInsider #NewportBeach #DanaPoint #WhaleWatching",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/7c7eef0ef47dc3c14445c5b09aade65a6710cd47/posts/2026-12-28/seasonal-gray-whale-season-is-here-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/7c7eef0ef47dc3c14445c5b09aade65a6710cd47/posts/2026-12-28/seasonal-gray-whale-season-is-here-2.png"
+   ],
+   "alt": [
+    "A gray whale surfacing and spouting close beside a white whale-watching boat on the blue Pacific off Newport Beach, sunny winter morning, coastline in the distance. Gray Whale Season Is Here / Newport Beach & Dana Point",
+    "A catamaran full of small passengers watching a gray whale tail rise from the ocean off Dana Point, with the harbor's coastal headland bluffs behind. Two Ways to See Gray Whales / Newport Landing / Cruises 9 a.m., noon, 2:30 p.m. / Adults $41 weekdays, $45 weekends"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [
+    "captdaveswhalewatching"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Seasonal Experiences",
+     "Gray Whale Season Is Here",
+     "Newport Beach & Dana Point"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Seasonal Experiences",
+     "Two Ways to See Gray Whales",
+     "Newport Landing",
+     "Cruises 9 a.m., noon, 2:30 p.m.",
+     "Adults $41 weekdays, $45 weekends",
+     "Capt. Dave's Safari",
+     "Dana Point Harbor · 2.5 hours",
+     "Adults $100, kids 1-12 $70"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: Newport Landing Whale Watching and others",
+     "1/2"
+    ],
+    [
+     "AI-generated image • Sources: Newport Landing Whale Watching and others",
+     "2/2"
+    ]
+   ],
+   "source": "packages/2026-12-28/04-seasonal.json"
+  }
+ ]
+}
