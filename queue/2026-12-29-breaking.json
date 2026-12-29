@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-29",
+ "test": false,
+ "posts": [
+  {
+   "id": "breaking-flood-watch-for-new-year-s-storm",
+   "category": "Breaking News",
+   "headline": "Flood Watch for New Year's Storm",
+   "time": "2026-12-29T10:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "FLOOD WATCH FOR NEW YEAR'S STORM\n\nThe National Weather Service in San Diego has a Flood Watch for Orange County's coastal and inland areas and the Santa Ana Mountains and foothills, from Wednesday evening through Saturday morning. Forecasters warn several days of moderate to heavy rain could produce widespread flooding.\n\n• When: Wednesday evening, Dec. 30, through 8 a.m. Saturday, Jan. 2\n• Rain: 5 to 6 inches possible along the Orange County coastal plain\n• Risk: runoff may flood rivers, creeks, streams and low-lying areas\n• Sandbags: free empty sandbags at most OCFA fire stations; bring your own shovel. Info: (714) 573-6200 or ocfa.org\n• Forecast: weather.gov/sgx\n\nNever drive through flooded streets or underpasses, and stay out of flood-control channels during storms. Monitor later forecasts and be ready to act if Flash Flood Warnings are issued.\n\nSource: National Weather Service, Orange County Fire Authority, New Santa Ana, Dec. 29, 2026.\nAI-generated editorial illustration.\n\n@ocfireauthority\n\n#OrangeCounty #OrangeCountyInsider #SantaAna #FloodWatch",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/e6bc1089aa4760c6f80632048b4112056f49e10a/posts/2026-12-29/breaking-flood-watch-for-new-year-s-storm-1.png"
+   ],
+   "alt": [
+    "Dramatic dusk view of the concrete Santa Ana River flood-control channel in Orange County under heavy dark storm clouds and sheets of rain, rising brown water, a wet palm-lined street with orange cones and a road-closed barricade beside a stack of sandbags, the Santa Ana Mountains faint in the distance; no people. Flood Watch for New Year's Storm / Forecasters warn several days of heavy rain could flood OC streets and creeks. / OC · Wed. evening to Sat. morning / Starts Wednesday evening, Dec. 30"
+   ],
+   "draft": false,
+   "expires": "2027-01-02T08:00",
+   "booked": false,
+   "tags": [
+    "ocfireauthority"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Breaking News",
+     "Flood Watch for New Year's Storm",
+     "Forecasters warn several days of heavy rain could flood OC streets and creeks.",
+     "OC · Wed. evening to Sat. morning",
+     "Starts Wednesday evening, Dec. 30",
+     "5 to 6 inches on the coastal plain",
+     "Free sandbags at OCFA stations"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: National Weather Service San Diego (via GovOneStop) and others",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-29-breaking/01-breaking.json"
+  }
+ ]
+}
