@@ -10,9 +10,9 @@
    "timezone": "America/Los_Angeles",
    "text": "SQUID, FILMS AND FARM STANDS\n\nStart 2027 in South OC with a hands-on science add-on in Dana Point, a free film night in Laguna Beach and a Saturday market in Mission Viejo.\n\n🦑 Squid Dissections, Ocean Institute\n• Sat. Jan. 2 and Sun. Jan. 3, 10:30 a.m.–1:30 p.m.\n• 24200 Dana Point Harbor Dr., Dana Point\n• $5 add-on to general admission ($16 adults, $12 kids 19 months–13); each dissector needs their own ticket. Closed for general admission Jan. 1.\n• tickets.oceaninstitute.org\n\n🎬 Rivian Presents: The Cycle of Love\n• Sat. Jan. 2, doors 6:30 p.m., films 7 p.m.\n• Rivian South Coast Theater, 162 S. Coast Hwy., Laguna Beach\n• Free; RSVP link on the listing\n• visitlagunabeach.com/events/rivian-presents-the-cycle-of-love\n\n🥕 Farmers Market and Crafts\n• Sat. Jan. 2, 9 a.m.–1 p.m.\n• North Paseo at Los Osos, 25282 Marguerite Pkwy., Mission Viejo\n• Free\n• missionviejo.gov\n\nWhich one are you hitting first?\n\nSource: Ocean Institute, Visit Laguna Beach, Rivian, City of Mission Viejo, Dec. 30, 2026.\nAI-generated image.\n\n@ocean_institute @rivianofficial\n\n#OrangeCounty #OrangeCountyInsider #DanaPoint #LagunaBeach #MissionViejo",
    "media": [
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c2b67d60d3201b812e499fbaa1284307c69b4041/posts/2026-12-30/weekend-squid-films-and-farm-stands-1.png",
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c2b67d60d3201b812e499fbaa1284307c69b4041/posts/2026-12-30/weekend-squid-films-and-farm-stands-2.png",
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c2b67d60d3201b812e499fbaa1284307c69b4041/posts/2026-12-30/weekend-squid-films-and-farm-stands-3.png"
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c4f617bd911a8c9fab902a6dfcd2caaaa798ac50/posts/2026-12-30/weekend-squid-films-and-farm-stands-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c4f617bd911a8c9fab902a6dfcd2caaaa798ac50/posts/2026-12-30/weekend-squid-films-and-farm-stands-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c4f617bd911a8c9fab902a6dfcd2caaaa798ac50/posts/2026-12-30/weekend-squid-films-and-farm-stands-3.png"
    ],
    "alt": [
     "Close-up of a squid laid out on a lab tray with small dissection tools at a classroom table inside the Ocean Institute, Dana Point Harbor visible through the window, a few kids small in the background. Squid, Films and Farm Stands / South OC · Jan. 2–3 / Squid Dissections / Sat.–Sun. · 10:30 a.m.–1:30 p.m.",
@@ -70,7 +70,7 @@
      "3/3"
     ]
    ],
-   "source": "packages/2026-12-30/02-weekend-south-oc.json"
+   "source": "packages/2026-12-30-repaint-022108/02-weekend-south-oc.json"
   },
   {
    "id": "free-free-railcars-and-bay-exhibits",
@@ -80,7 +80,7 @@
    "timezone": "America/Los_Angeles",
    "text": "FREE RAILCARS AND BAY EXHIBITS\n\nTwo free stops to start the new year: walk through historic railcars in Fullerton, then explore estuary exhibits above Upper Newport Bay.\n\nFullerton Train Museum\n• Sat., Jan. 2, 9 a.m.-noon (open 1st and 3rd Saturdays)\n• Historic railcars, including cabooses, 1940s Union Pacific lounge cars and a 1951 Santa Fe streamlined sleeping car; guided tours\n• 📍 200 E. Santa Fe Ave., Fullerton (east end of the Fullerton Train Station)\n• 💲 Free\n\nPeter & Mary Muth Interpretive Center\n• Tue.-Sun., 10 a.m.-4 p.m.\n• Interactive exhibits on estuary life, plus live reptile and amphibian displays\n• Nature preserve trails open 7 a.m. to sunset\n• 📍 2301 University Drive, Newport Beach\n• 💲 Free admission; 🅿️ free parking\n\nPick one or do both this weekend.\n\nSource: Fullerton Train Museum, Newport Bay Conservancy, Dec. 30, 2026.\nAI-generated image.\n\n@fullertontrainmuseum @nbconservancy\n\n#OrangeCounty #OrangeCountyInsider #Fullerton #NewportBeach",
    "media": [
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c2b67d60d3201b812e499fbaa1284307c69b4041/posts/2026-12-30/free-free-railcars-and-bay-exhibits-1.png"
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/c4f617bd911a8c9fab902a6dfcd2caaaa798ac50/posts/2026-12-30/free-free-railcars-and-bay-exhibits-1.png"
    ],
    "alt": [
     "A vintage Santa Fe streamlined sleeping car and red cabooses on house tracks beside the Fullerton train station on a sunny winter morning, a small family walking alongside. Free Railcars and Bay Exhibits / Fullerton & Newport Beach / Train Museum: Sat. Jan. 2, 9-noon / Muth Center: Tue.-Sun., 10-4"
@@ -111,7 +111,7 @@
      ""
     ]
    ],
-   "source": "packages/2026-12-30/03-free.json"
+   "source": "packages/2026-12-30-repaint-022108/03-free.json"
   },
   {
    "id": "seasonal-two-ways-to-count-down-to-2027",
