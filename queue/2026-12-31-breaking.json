@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-31",
+ "test": false,
+ "posts": [
+  {
+   "id": "breaking-canyon-evacuation-warning-issued",
+   "category": "Breaking News",
+   "headline": "Canyon Evacuation Warning Issued",
+   "time": "2026-12-31T10:35:00",
+   "timezone": "America/Los_Angeles",
+   "text": "CANYON EVACUATION WARNING ISSUED\n\nOrange County issued a voluntary evacuation warning Thursday for three canyon areas near the Airport Fire burn scar, where heavy rain could trigger debris flows. Officials say it could become a mandatory order with little or no notice if conditions worsen.\n\n• Where: along Trabuco Creek, Hot Springs Canyon and Bell Canyon\n• When: in effect since 8 a.m. Thursday, Dec. 31\n• What to do: leave early, especially if you have a disability, need help evacuating or have large animals. Stay with friends, family or at a hotel outside the area\n• Shelter help: 657-267-7737\n• Evacuation help: OC Sheriff dispatch, 714-647-7000\n• Large animals: OC Animal Care, 714-935-6848 (8 a.m.-5 p.m.) or 714-259-1122 (5 p.m.-8 a.m.)\n• Road restrictions may be in effect, especially along Trabuco Creek\n• A flood watch covers Orange County through 8 a.m. Saturday\n• Maps and updates: ocsheriff.gov/airportfire\n\nSend this to anyone who lives or rides in the canyons.\n\nSource: Patch, MyNewsLA, Dec. 31, 2026.\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #TrabucoCanyon #OCStorm",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8e75af0eae221ceaa7ba8a139a038e2b660c206f/posts/2026-12-31/breaking-canyon-evacuation-warning-issued-1.png"
+   ],
+   "alt": [
+    "Dramatic dusk view of a steep, fire-scarred canyon in the Santa Ana Mountains under dark rain clouds, muddy runoff along a rocky creek, a narrow canyon road with orange cones and an evacuation warning barricade; no people. Canyon Evacuation Warning Issued / Heavy rain could trigger debris flows near the Airport Fire burn scar. / Trabuco Canyon area · Now / Warning in effect since 8 a.m."
+   ],
+   "draft": false,
+   "expires": "2027-01-02T08:00",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Breaking News",
+     "Canyon Evacuation Warning Issued",
+     "Heavy rain could trigger debris flows near the Airport Fire burn scar.",
+     "Trabuco Canyon area · Now",
+     "Warning in effect since 8 a.m.",
+     "Trabuco, Hot Springs, Bell canyons",
+     "Shelter help: 657-267-7737"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Patch and others",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-31-breaking/01-breaking.json"
+  }
+ ]
+}
