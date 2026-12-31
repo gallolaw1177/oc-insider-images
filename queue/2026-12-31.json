@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-31",
+ "test": false,
+ "posts": [
+  {
+   "id": "family-storytime-and-a-book-signing",
+   "category": "Family Activities",
+   "headline": "Storytime and a Book Signing",
+   "time": "2026-12-31T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "STORYTIME AND A BOOK SIGNING\n\nPretend City Children's Museum in Irvine hosts Storytime Sundays on the first Sunday of every month. This Sunday it's storytime and a book signing with local children's author Marie Chan.\n\n• When: Sunday, Jan. 3, 11 a.m. and 2:30 p.m. (programs last 10 to 30 minutes)\n• Where: Pretend City, 29 Hubble, Irvine\n• Cost: Included in museum admission\n• Space is limited, so book tickets ahead; members don't need a reservation\n• Museum hours: Tuesday to Sunday, 10 a.m. to 4 p.m.\n• Info: pretendcity.org\n\nSave this for your first weekend of 2027.\n\nSource: Pretend City Children's Museum, Dec. 31, 2026.\nAI-generated image.\n\n#OrangeCounty #OrangeCountyInsider #Irvine #PretendCity",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8808af805e32ee7b0e0174329e366363da3cb3fb/posts/2026-12-31/family-storytime-and-a-book-signing-1.png"
+   ],
+   "alt": [
+    "Inside a bright children's museum made like a kid-sized pretend town with small colorful storefronts, a friendly author reads a big picture book aloud to small children sitting on a rug, a stack of books ready to sign on a little table. Storytime and a Book Signing / Pretend City · Irvine / Sun., Jan. 3 / 11 AM and 2:30 PM"
+   ],
+   "draft": false,
+   "expires": "2027-01-03T15:00",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Family Activities",
+     "Storytime and a Book Signing",
+     "Pretend City · Irvine",
+     "Sun., Jan. 3",
+     "11 AM and 2:30 PM",
+     "Included with museum admission"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: Pretend City Children's Museum",
+     ""
+    ]
+   ],
+   "source": "packages/2026-12-31/04-family.json"
+  }
+ ]
+}
