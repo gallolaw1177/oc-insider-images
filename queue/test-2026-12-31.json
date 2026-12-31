@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-31",
+ "test": true,
+ "posts": [
+  {
+   "id": "history-oc-beat-school-segregation-first",
+   "category": "history",
+   "headline": "OC Beat School Segregation First",
+   "time": "2026-12-31T16:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "TEST ONLY\n\nSave this for later and send it to a friend.\nAI-generated editorial illustration.\n\n#OrangeCountyInsider #OrangeCounty",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8b7c22994933152cd68d13986fa1052a286848cc/posts/2026-12-31/history-oc-beat-school-segregation-first-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8b7c22994933152cd68d13986fa1052a286848cc/posts/2026-12-31/history-oc-beat-school-segregation-first-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8b7c22994933152cd68d13986fa1052a286848cc/posts/2026-12-31/history-oc-beat-school-segregation-first-3.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8b7c22994933152cd68d13986fa1052a286848cc/posts/2026-12-31/history-oc-beat-school-segregation-first-4.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8b7c22994933152cd68d13986fa1052a286848cc/posts/2026-12-31/history-oc-beat-school-segregation-first-5.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8b7c22994933152cd68d13986fa1052a286848cc/posts/2026-12-31/history-oc-beat-school-segregation-first-6.png"
+   ],
+   "alt": [
+    "A 1940s Orange County schoolyard among orange groves, children with lunch pails at a small schoolhouse gate, warm golden light; no readable signs. OC Beat School Segregation First / Seven years before Brown v. Board, OC families won in court. / Westminster · 1945-47",
+    "A modest 1940s schoolhouse in Westminster surrounded by orange groves and dirt roads. Turned Away / 1944 / The Mendez children were sent to a separate 'Mexican school' in Westminster instead of the nearby school.",
+    "A 1940s kitchen table with a family's letters and a typewriter, warm lamp light. Families Sue / 1945 / Gonzalo and Felicitas Mendez and other families sued four Orange County school districts.",
+    "A 1940s federal courtroom with wooden benches and tall windows, sunlight streaming in. A Judge Rules / 1946 / A federal judge ruled the segregation unconstitutional, a first in the nation.",
+    "A 1940s newspaper stand at a California street corner, people reading papers. The Ruling Holds / 1947 / An appeals court upheld it, and California soon ended school segregation by law.",
+    "A bright modern Orange County elementary school courtyard with a mural of children reading. Today / 2011 / Sylvia Mendez received the Presidential Medal of Freedom. A Westminster school carries the family's name. / Save this · Send it to a friend"
+   ],
+   "draft": true,
+   "expires": "",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Cool OC History",
+     "OC Beat School Segregation First",
+     "Seven years before Brown v. Board, OC families won in court.",
+     "Westminster · 1945-47"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Cool OC History",
+     "Turned Away",
+     "1944",
+     "The Mendez children were sent to a separate 'Mexican school' in Westminster instead of the nearby school."
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Cool OC History",
+     "Families Sue",
+     "1945",
+     "Gonzalo and Felicitas Mendez and other families sued four Orange County school districts."
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Cool OC History",
+     "A Judge Rules",
+     "1946",
+     "A federal judge ruled the segregation unconstitutional, a first in the nation."
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Cool OC History",
+     "The Ruling Holds",
+     "1947",
+     "An appeals court upheld it, and California soon ended school segregation by law."
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "Cool OC History",
+     "Today",
+     "2011",
+     "Sylvia Mendez received the Presidential Medal of Freedom. A Westminster school carries the family's name.",
+     "Save this · Send it to a friend"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: Test",
+     "1/6"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Test",
+     "2/6"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Test",
+     "3/6"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Test",
+     "4/6"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Test",
+     "5/6"
+    ],
+    [
+     "AI-generated editorial illustration • Sources: Test",
+     "6/6"
+    ]
+   ],
+   "source": "packages/test-history/01-history.json"
+  }
+ ]
+}
