@@ -1,0 +1,85 @@
+{
+ "date": "2027-01-01",
+ "test": false,
+ "posts": [
+  {
+   "id": "news-storm-aid-loans-open-for-oc",
+   "category": "Local News & Important Updates",
+   "headline": "Storm Aid Loans Open for OC",
+   "time": "2027-01-01T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "STORM AID LOANS OPEN FOR OC\n\nThe U.S. Small Business Administration has opened disaster loans for Orange County homeowners, renters, businesses and nonprofits hit by the Oct. 27-29 king tides and storm. Orange County is the primary county in the declaration; Los Angeles, Riverside, San Bernardino and San Diego counties are also covered.\n\n• Homeowners: up to $500,000 to repair or replace a primary home\n• Homeowners and renters: up to $100,000 for personal property\n• Businesses and nonprofits: up to $2 million for physical damage\n• Physical damage deadline: Feb. 26, 2027\n• Economic injury deadline: Sept. 28, 2027\n• Apply: sba.gov/disaster or lending.sba.gov, or call 866-SBA-HELP (722-4357)\n\nSend this to someone whose home or shop was damaged in the October storm.\n\nSource: U.S. Small Business Administration (Federal Register notice, Dec. 28, 2026), NBC Los Angeles (Dec. 29, 2026).\nAI-generated editorial illustration.\n\n#OrangeCounty #OrangeCountyInsider #KingTides #DisasterRelief",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/97faa82ef6eb7bd93940f9db48c5d406d7a12ed1/posts/2027-01-01/news-storm-aid-loans-open-for-oc-1.png"
+   ],
+   "alt": [
+    "Dramatic golden-hour view of an Orange County harbor neighborhood after a king tide: wet streets, sandbags along a seawall, water receding, with official loan papers and a calculator on a clipboard in the foreground; no people. Storm Aid Loans Open for OC / SBA offers disaster loans after the Oct. 27-29 king tides and storm. / Orange County · Oct. 27-29 storm / Damage loans: apply by Feb. 26"
+   ],
+   "draft": false,
+   "expires": "2027-02-26T23:59",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Local News",
+     "Storm Aid Loans Open for OC",
+     "SBA offers disaster loans after the Oct. 27-29 king tides and storm.",
+     "Orange County · Oct. 27-29 storm",
+     "Damage loans: apply by Feb. 26",
+     "Homes: up to $500,000",
+     "Apply at sba.gov/disaster"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated editorial illustration • Sources: U.S. Small Business Administration (Federal Register notice) and others",
+     ""
+    ]
+   ],
+   "source": "packages/2027-01-01/03-news.json"
+  },
+  {
+   "id": "coffee-made-from-scratch-doughnuts-daily",
+   "category": "Coffee Shops & Bakeries",
+   "headline": "Made-From-Scratch Doughnuts Daily",
+   "time": "2027-01-01T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "MADE-FROM-SCRATCH DOUGHNUTS DAILY\n\nSidecar Doughnuts & Coffee serves handmade doughnuts and coffee from a small storefront on 17th Street in Costa Mesa. All of the doughnuts are made daily from scratch, and flavors like birthday cake and lemon poppy seed move fast.\n\n• 270 E. 17th St. #18, Costa Mesa\n• Open daily at 6:30 a.m.\n• Sunday-Thursday until 7 p.m.; Friday and Saturday until 9 p.m.\n• 949-873-5424\n• sidecardoughnuts.com\n\nSend this to a friend who needs a doughnut run.\n\nSource: Sidecar Doughnuts & Coffee, Travel Costa Mesa, Jan. 1, 2027.\nAI-generated image.\n\n@sidecardoughnuts\n\n#OrangeCounty #OrangeCountyInsider #CostaMesa #Doughnuts",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/97faa82ef6eb7bd93940f9db48c5d406d7a12ed1/posts/2027-01-01/coffee-made-from-scratch-doughnuts-daily-1.png"
+   ],
+   "alt": [
+    "Close-up of a tray of fresh handmade doughnuts, including a sprinkle-topped birthday cake doughnut and a lemon poppy seed doughnut, beside a cup of coffee on the counter of a small Costa Mesa storefront bakery, morning sunlight, a customer small in the background. Made-From-Scratch Doughnuts Daily / Sidecar Doughnuts · Costa Mesa / 270 E. 17th St. #18 / Opens daily at 6:30 AM"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [
+    "sidecardoughnuts"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Coffee & Bakeries",
+     "Made-From-Scratch Doughnuts Daily",
+     "Sidecar Doughnuts · Costa Mesa",
+     "270 E. 17th St. #18",
+     "Opens daily at 6:30 AM",
+     "Birthday cake, lemon poppy seed"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: Sidecar Doughnuts & Coffee, Travel Costa Mesa",
+     ""
+    ]
+   ],
+   "source": "packages/2027-01-01/04-coffee.json"
+  }
+ ]
+}
