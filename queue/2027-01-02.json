@@ -1,0 +1,114 @@
+{
+ "date": "2027-01-02",
+ "test": false,
+ "posts": [
+  {
+   "id": "heroes-hb-students-collected-21-000-lbs",
+   "category": "Community Heroes",
+   "headline": "HB Students Collected 21,000+ Lbs",
+   "time": "2027-01-02T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "HB STUDENTS COLLECTED 21,000+ LBS\n\nEdison High School students in Huntington Beach collected more than 21,000 pounds of food donations, earning recognition in multiple categories of the Huntington Beach Union High School District's annual canned food drive.\n\n• Who: Edison High School students\n• Collected: more than 21,000 pounds of food donations\n• Recognition: multiple categories of the district's annual canned food drive\n• Also this season: the Anaheim Elementary School District held a Dec. 18 holiday giveaway with toys, clothing, free haircuts and groceries from Mary's Kitchen Pantry, and more than 80 transitional kindergarten and kindergarten students at Woodcrest Elementary in Fullerton received new toys\n\nSend this to an Edison High family.\n\nSource: Orange County Department of Education, Dec. 30, 2026.\nAI-generated image.\n\n@hb_uhsd\n\n#OrangeCounty #OrangeCountyInsider #HuntingtonBeach #GiveBack",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/heroes-hb-students-collected-21-000-lbs-1.png"
+   ],
+   "alt": [
+    "Sunny Huntington Beach high school quad, teenage students stacking a huge colorful mountain of canned goods and food boxes on pallets, palm trees and stucco school buildings behind. HB Students Collected 21,000+ Lbs / Huntington Beach · Edison High / 21,000+ pounds of food collected / Recognized in district food drive"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [
+    "hb_uhsd"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "Community Heroes",
+     "HB Students Collected 21,000+ Lbs",
+     "Huntington Beach · Edison High",
+     "21,000+ pounds of food collected",
+     "Recognized in district food drive",
+     "Part of OC school holiday drives"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: Orange County Department of Education",
+     ""
+    ]
+   ],
+   "source": "packages/2027-01-02/02-heroes.json"
+  },
+  {
+   "id": "spotlight-your-day-in-seal-beach",
+   "category": "Neighborhood & City Spotlights",
+   "headline": "Your Day in Seal Beach",
+   "time": "2027-01-02T08:00:00",
+   "timezone": "America/Los_Angeles",
+   "text": "YOUR DAY IN SEAL BEACH\n\nSeal Beach incorporated on Oct. 25, 1915, and is named after the seals that once frequented its beachfront. The city of 25,282 (2020 Census) is home to the second longest wooden pier in California.\n\nWhat to do and eat:\n• The pier: originally built in the early 1900s and rebuilt in the 1980s after a storm destroyed two sections\n• O'Malley's on Main, 140 Main St: Mon-Thu noon-10 PM, Fri noon-midnight, Sat 9 AM-midnight, Sun 9 AM-11 PM\n• The Abbey, 306 Main St: Mon-Thu 11:30 AM-9 PM, Fri 11:30 AM-9:30 PM, Sat 11 AM-9:30 PM, Sun 10 AM-9 PM\n• Seal Beach National Wildlife Refuge: free guided tour once a month on the last Saturday (except December); reserve at (562) 598-1024. U.S. citizens only, photo ID for 18+\n\nLocal tip: Main Street paid parking is enforced daily from 8 AM to 6 PM at $1 an hour with a 2-hour limit, paid by plate. The pier and beach lots can close during king tides and high surf.\n\nSave this for your next beach day.\n\nSource: City of Seal Beach, U.S. Fish & Wildlife Service, O'Malley's on Main, The Abbey, Jan. 2, 2027.\nAI-generated image.\n\n@omalleys_sealbeach @theabbeysealbeach\n\n#OrangeCounty #OrangeCountyInsider #SealBeach #MainStreet",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/spotlight-your-day-in-seal-beach-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/spotlight-your-day-in-seal-beach-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/spotlight-your-day-in-seal-beach-3.png"
+   ],
+   "alt": [
+    "Sunny Seal Beach: a long wooden pier on pilings stretching far out over blue Pacific waves, wide sand beach, lifeguard tower, small surfers, clear winter sky. Your Day in Seal Beach / Seal Beach · Since 1915",
+    "Seal Beach Main Street: low small-town storefronts and cafe patios with outdoor tables, people strolling, the wooden pier and ocean visible at the end of the street. What to Do & Eat / Walk CA's 2nd-longest wood pier / O'Malley's on Main, 140 Main St / The Abbey, 306 Main St",
+    "Seal Beach Main Street curb with parking spaces and a pay-by-plate parking kiosk, palm trees, storefronts, the pier and ocean in the distance. Local Tip / Main St meters: $1 an hour / Paid daily 8 AM - 6 PM / 2-hour limit, pay by plate"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [
+    "omalleys_sealbeach",
+    "theabbeysealbeach"
+   ],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "City Spotlight",
+     "Your Day in Seal Beach",
+     "Seal Beach · Since 1915"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "City Spotlight",
+     "What to Do & Eat",
+     "Walk CA's 2nd-longest wood pier",
+     "O'Malley's on Main, 140 Main St",
+     "The Abbey, 306 Main St",
+     "Free monthly wildlife refuge tour"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "City Spotlight",
+     "Local Tip",
+     "Main St meters: $1 an hour",
+     "Paid daily 8 AM - 6 PM",
+     "2-hour limit, pay by plate",
+     "Save this · Send it to a friend"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: City of Seal Beach and others",
+     "1/3"
+    ],
+    [
+     "AI-generated image • Sources: City of Seal Beach and others",
+     "2/3"
+    ],
+    [
+     "AI-generated image • Sources: City of Seal Beach and others",
+     "3/3"
+    ]
+   ],
+   "source": "packages/2027-01-02/03-spotlight.json"
+  }
+ ]
+}
