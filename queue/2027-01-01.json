@@ -80,6 +80,113 @@
     ]
    ],
    "source": "packages/2027-01-01/04-coffee.json"
+  },
+  {
+   "id": "monthly-your-january-oc-calendar",
+   "category": "This Month in OC",
+   "headline": "Your January OC Calendar",
+   "time": "2027-01-02T06:30:00",
+   "timezone": "America/Los_Angeles",
+   "text": "YOUR JANUARY OC CALENDAR\n\nFive things worth planning around this month, from whales off Dana Point to snow in Lake Forest.\n\n🐋 Gray Whale Watching, Dana Wharf, Dana Point\n• Multiple trips daily; Dana Wharf lists gray whales November to May\n• From $72.08 adults, $55.12 kids 3-12 (half-price adult fares on Tuesdays)\n• danawharf.com\n\n🎭 Renaissance Faire Family Festival, Bowers Museum, Santa Ana\n• Sun., Jan. 10, 11 a.m.-3 p.m., Key Courtyard\n• Free: performances, art making, face painting\n• bowers.org/programs\n\n❄️ Snowfest, Pittsford Park, Lake Forest\n• Sat., Jan. 16, three family sessions starting at 10:30 a.m.\n• $10 wristbands in advance at the Lake Forest Sports Park and Recreation Center (they sell out); $15 cash on the day if any remain\n• lakeforestca.gov\n\n🎨 MAKE: Music and Nature, UC Irvine Langson, 3333 Avenue of the Arts, Costa Mesa\n• Sun., Jan. 24, 11 a.m.-4 p.m.\n• Free, drop-in, all ages\n• langson.uci.edu\n\n🎪 Knott's PEANUTS Celebration, Knott's Berry Farm, Buena Park\n• Saturdays and Sundays, Jan. 30 to Feb. 21, plus Presidents Day\n• Park tickets from $69 online (taxes may apply)\n• sixflags.com/knotts\n\nSave this for your January weekends.\n\nSource: Dana Wharf, Bowers Museum, City of Lake Forest, UC Irvine Langson, Knott's Berry Farm, Jan. 1, 2027.\nAI-generated image.\n\n#OrangeCounty #OrangeCountyInsider #ThingsToDoOC",
+   "media": [
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8687af47768952231c0b6144733c113c11f34121/posts/2027-01-01/monthly-your-january-oc-calendar-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8687af47768952231c0b6144733c113c11f34121/posts/2027-01-01/monthly-your-january-oc-calendar-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8687af47768952231c0b6144733c113c11f34121/posts/2027-01-01/monthly-your-january-oc-calendar-3.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8687af47768952231c0b6144733c113c11f34121/posts/2027-01-01/monthly-your-january-oc-calendar-4.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8687af47768952231c0b6144733c113c11f34121/posts/2027-01-01/monthly-your-january-oc-calendar-5.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/8687af47768952231c0b6144733c113c11f34121/posts/2027-01-01/monthly-your-january-oc-calendar-6.png"
+   ],
+   "alt": [
+    "A bright collage-free wide view of Orange County in winter sunshine: Dana Point harbor bluffs with a whale-watching boat in the foreground and palm trees, families on the dock. Your January OC Calendar / All around OC · January 2027 / Swipe for all 5",
+    "A gray whale surfacing with a spout beside a whale-watching catamaran off the Dana Point bluffs on a clear winter morning, passengers at the rail. Gray Whale Watching / Daily trips all month / Dana Wharf, Dana Point / From $72.08 adults",
+    "A sunny Spanish-revival museum courtyard with a family festival: performers in Renaissance costumes, kids face painting, white arches and tile roofs. Renaissance Faire at Bowers / Sun., Jan. 10, 11 a.m.-3 p.m. / Bowers Museum, Santa Ana / Free",
+    "Kids sledding and playing in a patch of trucked-in snow in a Southern California park with palm trees and blue sky, parents watching. Lake Forest Snowfest / Sat., Jan. 16, from 10:30 a.m. / Pittsford Park, Lake Forest / $10 wristband",
+    "Families making art together at tables inside a bright modern art museum with tall glass walls and sunlight. MAKE: Music and Nature / Sun., Jan. 24, 11 a.m.-4 p.m. / UC Irvine Langson, Costa Mesa / Free, drop-in",
+    "A sunny Old West theme-park street with wooden storefronts decorated for a winter festival, families strolling; no characters, no logos. Knott's PEANUTS Celebration / Weekends from Sat., Jan. 30 / Knott's, Buena Park / Park tickets from $69 online"
+   ],
+   "draft": false,
+   "expires": "",
+   "booked": false,
+   "tags": [],
+   "slide_tags": {},
+   "lettering": "poster",
+   "expect": [
+    [
+     "ORANGE COUNTY INSIDER",
+     "This Month in OC",
+     "Your January OC Calendar",
+     "All around OC · January 2027",
+     "Swipe for all 5"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "This Month in OC",
+     "Gray Whale Watching",
+     "Daily trips all month",
+     "Dana Wharf, Dana Point",
+     "From $72.08 adults"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "This Month in OC",
+     "Renaissance Faire at Bowers",
+     "Sun., Jan. 10, 11 a.m.-3 p.m.",
+     "Bowers Museum, Santa Ana",
+     "Free"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "This Month in OC",
+     "Lake Forest Snowfest",
+     "Sat., Jan. 16, from 10:30 a.m.",
+     "Pittsford Park, Lake Forest",
+     "$10 wristband"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "This Month in OC",
+     "MAKE: Music and Nature",
+     "Sun., Jan. 24, 11 a.m.-4 p.m.",
+     "UC Irvine Langson, Costa Mesa",
+     "Free, drop-in"
+    ],
+    [
+     "ORANGE COUNTY INSIDER",
+     "This Month in OC",
+     "Knott's PEANUTS Celebration",
+     "Weekends from Sat., Jan. 30",
+     "Knott's, Buena Park",
+     "Park tickets from $69 online",
+     "Save this · Send it to a friend"
+    ]
+   ],
+   "ours": [
+    [
+     "AI-generated image • Sources: Dana Wharf, Bowers Museum and others",
+     "1/6"
+    ],
+    [
+     "AI-generated image • Sources: Dana Wharf, Bowers Museum and others",
+     "2/6"
+    ],
+    [
+     "AI-generated image • Sources: Dana Wharf, Bowers Museum and others",
+     "3/6"
+    ],
+    [
+     "AI-generated image • Sources: Dana Wharf, Bowers Museum and others",
+     "4/6"
+    ],
+    [
+     "AI-generated image • Sources: Dana Wharf, Bowers Museum and others",
+     "5/6"
+    ],
+    [
+     "AI-generated image • Sources: Dana Wharf, Bowers Museum and others",
+     "6/6"
+    ]
+   ],
+   "source": "packages/2027-01-01-monthly/01-monthly.json"
   }
  ]
 }
