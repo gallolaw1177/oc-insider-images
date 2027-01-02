@@ -50,9 +50,9 @@
    "timezone": "America/Los_Angeles",
    "text": "YOUR DAY IN SEAL BEACH\n\nSeal Beach incorporated on Oct. 25, 1915, and is named after the seals that once frequented its beachfront. The city of 25,282 (2020 Census) is home to the second longest wooden pier in California.\n\nWhat to do and eat:\n• The pier: originally built in the early 1900s and rebuilt in the 1980s after a storm destroyed two sections\n• O'Malley's on Main, 140 Main St: Mon-Thu noon-10 PM, Fri noon-midnight, Sat 9 AM-midnight, Sun 9 AM-11 PM\n• The Abbey, 306 Main St: Mon-Thu 11:30 AM-9 PM, Fri 11:30 AM-9:30 PM, Sat 11 AM-9:30 PM, Sun 10 AM-9 PM\n• Seal Beach National Wildlife Refuge: free guided tour once a month on the last Saturday (except December); reserve at (562) 598-1024. U.S. citizens only, photo ID for 18+\n\nLocal tip: Main Street paid parking is enforced daily from 8 AM to 6 PM at $1 an hour with a 2-hour limit, paid by plate. The pier and beach lots can close during king tides and high surf.\n\nSave this for your next beach day.\n\nSource: City of Seal Beach, U.S. Fish & Wildlife Service, O'Malley's on Main, The Abbey, Jan. 2, 2027.\nAI-generated image.\n\n@omalleys_sealbeach @theabbeysealbeach\n\n#OrangeCounty #OrangeCountyInsider #SealBeach #MainStreet",
    "media": [
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/spotlight-your-day-in-seal-beach-1.png",
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/spotlight-your-day-in-seal-beach-2.png",
-    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/d39e34d6da1327ff2888d346740926f02006a95f/posts/2027-01-02/spotlight-your-day-in-seal-beach-3.png"
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/6286babd76b0f3d81ef289716e6520d186fa53ba/posts/2027-01-02/spotlight-your-day-in-seal-beach-1.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/6286babd76b0f3d81ef289716e6520d186fa53ba/posts/2027-01-02/spotlight-your-day-in-seal-beach-2.png",
+    "https://raw.githubusercontent.com/gallolaw1177/oc-insider-images/6286babd76b0f3d81ef289716e6520d186fa53ba/posts/2027-01-02/spotlight-your-day-in-seal-beach-3.png"
    ],
    "alt": [
     "Sunny Seal Beach: a long wooden pier on pilings stretching far out over blue Pacific waves, wide sand beach, lifeguard tower, small surfers, clear winter sky. Your Day in Seal Beach / Seal Beach · Since 1915",
@@ -108,7 +108,7 @@
      "3/3"
     ]
    ],
-   "source": "packages/2027-01-02/03-spotlight.json"
+   "source": "packages/2027-01-02-repaint-023620/03-spotlight.json"
   }
  ]
 }
